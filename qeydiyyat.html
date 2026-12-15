@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qeydiyyat — İrəli</title>
+  <meta name="description" content="İrəli-də pulsuz hesab yarat: bacarıqlarını qiymətləndir, fərdi öyrənmə planı və karyera yol xəritəsi əldə et.">
+  <meta name="theme-color" content="#081226">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="auth-body" data-auth="register">
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M10.5 6.5 5 12l5.5 5.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 4.6 4.6L19.5 6.8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.2 13.8 8.2 18.8 10l-5 1.8L12 16.8l-1.8-5L5.2 10l5-1.8L12 3.2Z"/><path d="m18.4 15.4.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="m4 7.4 8 5.6 8-5.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M4 4l16 16"/><path d="M9.9 5.8A9.9 9.9 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3.4 4.1M6.4 8A16.5 16.5 0 0 0 2.5 12S6 18.5 12 18.5a9.7 9.7 0 0 0 4.2-.9"/><path d="M9.9 9.9a3.2 3.2 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.2M12 16.3v.2"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#authMain">Formaya keç</a>
+
+  <div class="auth">
+    <!-- ===== Sol tərəf ===== -->
+    <aside class="auth__aside">
+      <div class="auth__aside-top">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span>
+          <span class="brand__name">irəli</span>
+        </a>
+        <a class="auth-back" href="index.html">
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+          Ana səhifə
+        </a>
+      </div>
+
+      <div class="auth__aside-body">
+        <span class="eyebrow eyebrow--light">
+          <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
+          Pulsuz hesab
+        </span>
+        <h1>Gələcəyini qurmaq üçün <span>ilk addım.</span></h1>
+        <p class="auth__aside-lead">
+          Profilini yarat, bacarıqlarını qiymətləndir və sənə uyğun
+          öyrənmə planını dərhal əldə et.
+        </p>
+
+        <ul class="auth-features">
+          <li>
+            <span class="auth-features__check" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg></span>
+            2 dəqiqədə profil və bacarıq qiymətləndirməsi
+          </li>
+          <li>
+            <span class="auth-features__check" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg></span>
+            Fərdi öyrənmə planı və karyera yol xəritəsi
+          </li>
+          <li>
+            <span class="auth-features__check" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg></span>
+            Panelə avtomatik keçid — əlavə addım yoxdur
+          </li>
+        </ul>
+
+        <div class="auth-mini">
+          <div class="mini-ring">
+            <svg viewBox="0 0 72 72" role="presentation">
+              <circle class="mini-ring__track" cx="36" cy="36" r="30"/>
+              <circle class="mini-ring__meter" cx="36" cy="36" r="30" pathLength="100" style="stroke-dashoffset:0"/>
+            </svg>
+            <span>100%</span>
+          </div>
+          <div class="auth-mini__text">
+            <strong>Qeydiyyat</strong>
+            <span>Profilin hazır olur</span>
+          </div>
+          <span class="auth-mini__badge">Pulsuz</span>
+        </div>
+      </div>
+
+      <div class="auth__aside-foot">
+        <span>© 2026 İrəli</span>
+        <span>Demo model · təqdimat əsasında</span>
+      </div>
+    </aside>
+
+    <!-- ===== Sağ tərəf ===== -->
+    <main class="auth__main" id="authMain">
+      <div class="auth-card">
+        <div class="auth-card__head">
+          <span class="auth-card__eyebrow">Yeni hesab</span>
+          <h2>Hesab yarat</h2>
+          <p class="auth-card__sub">Bir neçə məlumat kifayətdir — planını dərhal qurmağa başla.</p>
+        </div>
+
+        <div class="auth-alert" id="authAlert" role="alert">
+          <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+          <span data-alert-text></span>
+        </div>
+
+        <form class="auth-form" id="registerForm" novalidate>
+          <div class="auth-field">
+            <label for="regName">Ad və soyad</label>
+            <div class="auth-input">
+              <svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>
+              <input type="text" id="regName" name="name" placeholder="Ad Soyad" autocomplete="name" required aria-describedby="regNameError">
+            </div>
+            <p class="auth-field__error" id="regNameError"></p>
+          </div>
+
+          <div class="auth-field">
+            <label for="regEmail">E-poçt ünvanı</label>
+            <div class="auth-input">
+              <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
+              <input type="email" id="regEmail" name="email" placeholder="ad@example.com" autocomplete="email" inputmode="email" required aria-describedby="regEmailError">
+            </div>
+            <p class="auth-field__error" id="regEmailError"></p>
+          </div>
+
+          <div class="auth-field">
+            <label for="regPassword">Şifrə</label>
+            <div class="auth-input">
+              <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
+              <input type="password" id="regPassword" name="password" placeholder="Ən azı 6 simvol" autocomplete="new-password" minlength="6" required aria-describedby="regPasswordHint regPasswordError">
+              <button class="auth-input__toggle" type="button" data-password-toggle="regPassword" aria-label="Şifrəni göstər" aria-pressed="false">
+                <svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>
+              </button>
+            </div>
+            <p class="auth-hint" id="regPasswordHint">Ən azı 6 simvol, hərf və rəqəm tövsiyə olunur.</p>
+            <p class="auth-field__error" id="regPasswordError"></p>
+          </div>
+
+          <div class="auth-field">
+            <label for="regPassword2">Şifrəni təkrar et</label>
+            <div class="auth-input">
+              <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
+              <input type="password" id="regPassword2" name="password2" placeholder="Şifrəni yenidən yaz" autocomplete="new-password" minlength="6" required aria-describedby="regPassword2Error">
+              <button class="auth-input__toggle" type="button" data-password-toggle="regPassword2" aria-label="Şifrəni göstər" aria-pressed="false">
+                <svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>
+              </button>
+            </div>
+            <p class="auth-field__error" id="regPassword2Error"></p>
+          </div>
+
+          <div class="auth-field">
+            <label class="auth-check" for="regTerms">
+              <input type="checkbox" id="regTerms" name="terms" aria-describedby="regTermsError">
+              <span><a href="#" data-demo-note="Demo model — istifadə şərtləri səhifəsi hələ hazırlanmayıb.">İstifadə şərtləri</a> və <a href="#" data-demo-note="Demo model — məxfilik siyasəti səhifəsi hələ hazırlanmayıb.">məxfilik siyasəti</a> ilə razıyam.</span>
+            </label>
+            <p class="auth-field__error" id="regTermsError"></p>
+          </div>
+
+          <button class="btn btn--primary btn--lg auth-submit" type="submit">
+            <span data-btn-text>Hesab yarat</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </form>
+
+        <p class="auth-switch">
+          Artıq hesabın var?
+          <a href="giris.html">Daxil ol</a>
+        </p>
+
+        <p class="auth-legal">
+          Demo modeldir — hesab yalnız bu brauzerdə saxlanılır, məlumatlar heç
+          bir serverə göndərilmir. Qeydiyyatdan sonra panelə avtomatik keçid edilir.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

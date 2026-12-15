@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurs — İrəli</title>
+  <meta name="description" content="İrəli platformasında kurs dərslərini izləyin və irəliləyişinizi davam etdirin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body class="course-body">
+
+  <header class="course-topbar">
+    <div class="course-topbar__inner">
+      <a class="course-topbar__brand" href="panel.html#icmal">
+        <span class="course-topbar__mark" aria-hidden="true"><img class="course-topbar__logo" src="assets/logo.png" alt="" /></span>
+        <span class="course-topbar__wordmark">irəli</span>
+      </a>
+      <div class="course-topbar__right">
+        <a class="course-topbar__back" href="panel.html#kurslar">
+          <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          Panelə qayıt
+        </a>
+        <div class="course-topbar__user">
+          <span class="course-topbar__avatar" id="courseAvatar">KA</span>
+          <span class="course-topbar__name" id="courseUserName">Kənan Alışov</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="course-page" id="coursePage">
+    <div class="course-layout" id="courseLayout" hidden>
+      <aside class="course-sidebar">
+        <div class="course-sidebar__head">
+          <span class="course-kicker" id="courseCategory">Kurs</span>
+          <h1 id="courseTitle">Kurs</h1>
+          <p id="courseDesc"></p>
+        </div>
+
+        <div class="course-progress-card">
+          <div class="course-progress-card__row">
+            <span>Ümumi irəliləyiş</span>
+            <strong id="coursePercent">0%</strong>
+          </div>
+          <div class="course-progress-card__bar"><i id="courseBar" style="width:0%"></i></div>
+          <p class="course-progress-card__meta"><span id="courseDoneCount">0</span> / <span id="courseTotalCount">0</span> dərs tamamlandı</p>
+        </div>
+
+        <div class="course-lessons">
+          <div class="course-lessons__head">
+            <h2>Dərslər</h2>
+            <span id="courseDuration"></span>
+          </div>
+          <ol class="lesson-list" id="lessonList"></ol>
+        </div>
+      </aside>
+
+      <section class="lesson-view">
+        <div class="lesson-view__top">
+          <div>
+            <span class="course-kicker" id="lessonType">Dərs</span>
+            <p class="lesson-view__index" id="lessonIndex">Dərs 1</p>
+            <h2 id="lessonTitle">Dərs adı</h2>
+            <p class="lesson-view__meta" id="lessonMeta"></p>
+          </div>
+          <div class="lesson-view__badge" id="lessonStatus">Davam edir</div>
+        </div>
+
+        <div class="lesson-card">
+          <div class="lesson-video" id="lessonVideoWrap" hidden>
+            <div class="lesson-video__head">
+              <h3>Video dərs</h3>
+              <span>İnternet mənbəyi</span>
+            </div>
+            <div class="lesson-video__frame">
+              <iframe id="lessonVideo" title="Video dərs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <h3>Dərsin məzmunu</h3>
+          <p id="lessonIntro"></p>
+
+          <div class="lesson-points">
+            <h4>Bu dərsdə öyrənəcəksən</h4>
+            <ul id="lessonPoints"></ul>
+          </div>
+
+          <div class="lesson-task">
+            <div class="lesson-task__label">
+              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+              Praktik tapşırıq
+            </div>
+            <p id="lessonTask"></p>
+          </div>
+
+          <div class="practice-card" id="practiceCard">
+            <div class="practice-card__head">
+              <div>
+                <h4>Praktikanı yerinə yetir</h4>
+                <p>Cavabını yaz və yoxla. Dərsi tamamlamaq üçün praktiki tapşırığı düzgün yerinə yetirməlisən.</p>
+              </div>
+              <span class="practice-card__counter" id="practiceCounter">0 / 1</span>
+            </div>
+            <label class="practice-card__label" for="practiceAnswer">Cavabın</label>
+            <textarea id="practiceAnswer" rows="4" placeholder="Burada cavabını yaz..."></textarea>
+            <div class="practice-card__actions">
+              <button type="button" class="btn btn--primary btn--sm" id="checkPracticeBtn">Yoxla</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="clearPracticeBtn">Təmizlə</button>
+            </div>
+            <div class="practice-feedback" id="practiceFeedback" role="status" aria-live="polite"></div>
+          </div>
+
+          <div class="lesson-code" id="lessonCodeWrap" hidden>
+            <div class="lesson-code__head">
+              <span>Nümunə</span>
+              <button type="button" class="lesson-code__copy" id="copyCodeBtn">Kopyala</button>
+            </div>
+            <pre><code id="lessonCode"></code></pre>
+          </div>
+        </div>
+
+        <div class="lesson-actions">
+          <button type="button" class="btn btn--ghost" id="prevLessonBtn">Əvvəlki dərs</button>
+          <div class="lesson-actions__right">
+            <button type="button" class="btn btn--primary" id="completeLessonBtn">Dərsi tamamla</button>
+            <button type="button" class="btn btn--ghost" id="nextLessonBtn">Növbəti dərs</button>
+          </div>
+        </div>
+
+        <p class="course-note" id="courseNote">Dərsi tamamladıqdan sonra növbəti dərsə keçə bilərsən.</p>
+      </section>
+    </div>
+
+    <div class="course-empty" id="courseEmpty" hidden>
+      <span class="course-kicker">Kurs tapılmadı</span>
+      <h1>Bu kurs mövcud deyil</h1>
+      <p>Seçdiyin kurs tapılmadı və ya link düzgün deyil. Panelə qayıdıb kurs siyahısından seçə bilərsən.</p>
+      <a class="btn btn--primary" href="panel.html#kurslar">Kurslara qayıt</a>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/auth.js" defer></script>
+  <script src="js/courses.js" defer></script>
+  <script src="js/course-page.js" defer></script>
+</body>
+</html>
