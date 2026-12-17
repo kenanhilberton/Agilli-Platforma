@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ÅžÉ™xsi panel â€” Ä°rÉ™li</title>
-  <meta name="description" content="Ä°rÉ™li platformasÄ±nÄ±n ÅŸÉ™xsi paneli: bacarÄ±qlar, kurslar, yol xÉ™ritÉ™si vÉ™ karyera imkanlarÄ±.">
+  <title>Şəxsi panel — İrəli</title>
+  <meta name="description" content="İrəli platformasının şəxsi paneli: bacarıqlar, kurslar, yol xəritəsi və karyera imkanları.">
   <meta name="theme-color" content="#081226">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@
       <div class="sidebar__top">
         <a class="brand" href="panel.html#icmal">
           <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span>
-          <span class="brand__name">irÉ™li</span>
+          <span class="brand__name">irəli</span>
         </a>
         <button class="sidebar__close" id="sidebarClose" aria-label="Paneli baÄŸla">
           <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
@@ -68,7 +68,7 @@
           <span class="side-nav__badge">3</span>
         </a>
         <a href="#yol-xeritesi" data-nav>
-          <svg class="ico" aria-hidden="true"><use href="#i-route"/></svg> Yol xÉ™ritÉ™si
+          <svg class="ico" aria-hidden="true"><use href="#i-route"/></svg> Yol xəritəsi
         </a>
         <a href="#vakansiyalar" data-nav>
           <svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg> Vakansiyalar
@@ -77,8 +77,8 @@
 
       <div class="side-card">
         <div class="side-card__icon"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></div>
-        <strong>HÉ™ftÉ™lik hÉ™dÉ™f</strong>
-        <p>3 dÉ™rs tamamla vÉ™ Ã¶yrÉ™nmÉ™ seriyanÄ± qoru.</p>
+        <strong>Həftəlik hədəf</strong>
+        <p>3 dərs tamamla və öyrənmə seriyanı qoru.</p>
         <div class="side-card__bar"><i style="width:66%"></i></div>
         <span>2 / 3 tamamlandÄ±</span>
       </div>
@@ -86,7 +86,7 @@
       <div class="side-user">
         <div class="avatar" id="sideAvatar">A</div>
         <div class="side-user__info">
-          <strong id="sideUserName">KÉ™nan AlÄ±ÅŸov</strong>
+          <strong id="sideUserName">Kənan Alışov</strong>
           <span>Data analitiki yolu</span>
         </div>
         <button class="side-user__logout" id="logoutBtn" aria-label="Ã‡Ä±xÄ±ÅŸ">
@@ -95,7 +95,7 @@
       </div>
     </aside>
 
-    <!-- ===== Æsas hissÉ™ ===== -->
+    <!-- ===== Əsas hissə ===== -->
     <div class="main">
       <header class="topbar">
         <button class="topbar__menu" id="menuOpen" aria-label="Menyunu aÃ§">
@@ -103,34 +103,34 @@
         </button>
 
         <div class="topbar__title">
-          <span id="todayLabel">Bazar ertÉ™si, 14 dekabr</span>
-          <h1 id="panelGreeting">Salam, KÉ™nan ðŸ‘‹</h1>
+          <span id="todayLabel">Bazar ertəsi, 14 dekabr</span>
+          <h1 id="panelGreeting">Salam, Kənan 👋</h1>
         </div>
 
         <div class="topbar__tools">
           <label class="search">
             <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-            <input type="search" id="panelSearch" placeholder="Kurs vÉ™ ya vakansiya axtar" aria-label="Axtar">
+            <input type="search" id="panelSearch" placeholder="Kurs və ya vakansiya axtar" aria-label="Axtar">
           </label>
           <div class="notification-wrap">
-            <button class="icon-btn" id="bellBtn" aria-label="BildiriÅŸlÉ™r" aria-expanded="false" aria-controls="notificationPanel">
+            <button class="icon-btn" id="bellBtn" aria-label="Bildirişlər" aria-expanded="false" aria-controls="notificationPanel">
               <svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg>
               <span class="icon-btn__dot"></span>
             </button>
-            <div class="notification-panel" id="notificationPanel" role="dialog" aria-label="BildiriÅŸlÉ™r" hidden>
+            <div class="notification-panel" id="notificationPanel" role="dialog" aria-label="Bildirişlər" hidden>
               <div class="notification-panel__head">
-                <strong>BildiriÅŸlÉ™r</strong>
+                <strong>Bildirişlər</strong>
                 <button type="button" class="notification-panel__close" id="notifClose" aria-label="BaÄŸla">
                   <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
                 </button>
               </div>
-              <div class="notification-panel__sub">SÉ™nin Ã¼Ã§Ã¼n 3 yeni bildiriÅŸ var</div>
+              <div class="notification-panel__sub">Sənin üçün 3 yeni bildiriş var</div>
               <ul class="notification-list" id="notificationList">
                 <li class="notification">
                   <span class="notification__icon notification__icon--blue"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span>
                   <span class="notification__body">
-                    <strong>SQL kursunda irÉ™lilÉ™yiÅŸ</strong>
-                    <span>SQL vÉ™ mÉ™lumat bazalarÄ± kursunda yeni dÉ™rs aÃ§Ä±ldÄ±.</span>
+                    <strong>SQL kursunda irəliləyiş</strong>
+                    <span>SQL və məlumat bazaları kursunda yeni dərs açıldı.</span>
                     <time>BugÃ¼n, 09:20</time>
                   </span>
                 </li>
@@ -138,15 +138,15 @@
                   <span class="notification__icon notification__icon--teal"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
                   <span class="notification__body">
                     <strong>Yeni vakansiya uyÄŸunluÄŸu</strong>
-                    <span>ProfilinÉ™ 92% uyÄŸun yeni Junior Data Analyst vakansiyasÄ±.</span>
-                    <time>DÃ¼nÉ™n, 17:45</time>
+                    <span>Profilinə 92% uyğun yeni Junior Data Analyst vakansiyası.</span>
+                    <time>Dünən, 17:45</time>
                   </span>
                 </li>
                 <li class="notification">
                   <span class="notification__icon notification__icon--violet"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg></span>
                   <span class="notification__body">
-                    <strong>HÉ™ftÉ™lik hesabat hazÄ±rdÄ±r</strong>
-                    <span>Bu hÉ™ftÉ™ 3 dÉ™rs tamamladÄ±n vÉ™ seriyanÄ± qorudun.</span>
+                    <strong>Həftəlik hesabat hazırdır</strong>
+                    <span>Bu həftə 3 dərs tamamladın və seriyanı qorudun.</span>
                     <time>12 dekabr</time>
                   </span>
                 </li>
@@ -157,16 +157,16 @@
           <div class="profile-wrap">
             <button class="profile-trigger" id="profileBtn" aria-label="Profil" aria-expanded="false" aria-controls="profilePanel">
               <span class="profile-trigger__avatar" id="topAvatar">A</span>
-              <span class="profile-trigger__name" id="topUserName">KÉ™nan</span>
+              <span class="profile-trigger__name" id="topUserName">Kənan</span>
             </button>
-            <div class="profile-panel" id="profilePanel" role="dialog" aria-label="Profil tÉ™nzimlÉ™mÉ™lÉ™ri" hidden>
+            <div class="profile-panel" id="profilePanel" role="dialog" aria-label="Profil tənzimləmələri" hidden>
               <div class="notification-panel__head">
                 <strong>Profil</strong>
                 <button type="button" class="notification-panel__close" id="profileClose" aria-label="BaÄŸla">
                   <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
                 </button>
               </div>
-              <div class="notification-panel__sub">MÉ™lumatlarÄ±nÄ± yenilÉ™.</div>
+              <div class="notification-panel__sub">Məlumatlarını yenilə.</div>
               <form class="profile-form" id="profileForm">
                 <label class="profile-field">
                   <span>Ad soyad</span>
@@ -177,13 +177,13 @@
                   <input type="email" id="profileEmail" maxlength="80" required>
                 </label>
                 <label class="profile-field">
-                  <span>HÉ™dÉ™f</span>
+                  <span>Hədəf</span>
                   <select id="profileGoal">
                     <option value="Data analitik">Data analitik</option>
                     <option value="Frontend developer">Frontend developer</option>
                     <option value="Backend developer">Backend developer</option>
                     <option value="UX/UI dizayner">UX/UI dizayner</option>
-                    <option value="MÉ™hsul meneceri">MÉ™hsul meneceri</option>
+                    <option value="Məhsul meneceri">Məhsul meneceri</option>
                   </select>
                 </label>
                 <p class="profile-form__msg" id="profileMsg" aria-live="polite"></p>
@@ -196,13 +196,13 @@
 
       <main class="dashboard" id="icmal">
         <!-- Statistika -->
-        <section class="stats-row" aria-label="Ãœmumi gÃ¶stÉ™ricilÉ™r">
+        <section class="stats-row" aria-label="Ümumi göstəricilər">
           <article class="stat-card">
             <div class="stat-card__icon stat-card__icon--blue"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div>
             <div class="stat-card__body">
               <span class="stat-card__label">Ãœmumi hazÄ±rlÄ±q</span>
               <strong class="stat-card__value" id="overallScore">78%</strong>
-              <span class="stat-card__delta is-up">â†‘ 6% bu hÉ™ftÉ™</span>
+              <span class="stat-card__delta is-up">↑ 6% bu həftə</span>
             </div>
           </article>
 
@@ -218,9 +218,9 @@
           <article class="stat-card">
             <div class="stat-card__icon stat-card__icon--teal"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg></div>
             <div class="stat-card__body">
-              <span class="stat-card__label">Aktiv hÉ™dÉ™f</span>
+              <span class="stat-card__label">Aktiv hədəf</span>
               <strong class="stat-card__value">4</strong>
-              <span class="stat-card__delta">1-i bu hÉ™ftÉ™</span>
+              <span class="stat-card__delta">1-i bu həftə</span>
             </div>
           </article>
 
@@ -244,7 +244,7 @@
               </div>
               <button class="btn btn--ghost-dark btn--sm" id="refreshSkills">
                 <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
-                YenilÉ™
+                Yenilə
               </button>
             </div>
 
@@ -253,7 +253,7 @@
                 <div class="skill-row__icon skill-row__icon--blue"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></div>
                 <div class="skill-row__body">
                   <div class="skill-row__top">
-                    <span>RÉ™qÉ™msal savadlÄ±lÄ±q</span>
+                    <span>Rəqəmsal savadlılıq</span>
                     <b data-value>78%</b>
                   </div>
                   <div class="bar"><i data-bar style="--w:78%"></i></div>
@@ -263,7 +263,7 @@
                 <div class="skill-row__icon skill-row__icon--violet"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div>
                 <div class="skill-row__body">
                   <div class="skill-row__top">
-                    <span>ÃœnsiyyÉ™t</span>
+                    <span>Ünsiyyət</span>
                     <b data-value>65%</b>
                   </div>
                   <div class="bar"><i data-bar style="--w:65%"></i></div>
@@ -273,7 +273,7 @@
                 <div class="skill-row__icon skill-row__icon--teal"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div>
                 <div class="skill-row__body">
                   <div class="skill-row__top">
-                    <span>Analitik dÃ¼ÅŸÃ¼ncÉ™</span>
+                    <span>Analitik düşüncə</span>
                     <b data-value>82%</b>
                   </div>
                   <div class="bar"><i data-bar style="--w:82%"></i></div>
@@ -303,7 +303,7 @@
 
             <p class="panel-card__note">
               <svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>
-              Æn gÃ¼clÃ¼ tÉ™rÉ™fin â€” analitik dÃ¼ÅŸÃ¼ncÉ™. Ä°nkiÅŸaf Ã¼Ã§Ã¼n É™n bÃ¶yÃ¼k potensial: yaradÄ±cÄ± yanaÅŸma.
+              Ən güclü tərəfin — analitik düşüncə. İnkişaf üçün ən böyük potensial: yaradıcı yanaşma.
             </p>
           </section>
 
@@ -314,33 +314,33 @@
               <span class="ai-card__badge"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> AI karyera koÃ§u</span>
               <span class="ai-card__live">Aktiv</span>
             </div>
-            <h2>Bu hÉ™ftÉ™ analitik dÃ¼ÅŸÃ¼ncÉ™ni gÃ¼clÉ™ndirmÉ™yÉ™ fokuslan.</h2>
-            <p>ProfilinÉ™ É™sasÉ™n 3 addÄ±m hazÄ±rladÄ±m. HÉ™dÉ™finÉ™ Ã§atmaq Ã¼Ã§Ã¼n tÉ™xmini vaxt â€” 2 hÉ™ftÉ™.</p>
+            <h2>Bu həftə analitik düşüncəni gücləndirməyə fokuslan.</h2>
+            <p>Profilinə əsasən 3 addım hazırladım. Hədəfinə çatmaq üçün təxmini vaxt — 2 həftə.</p>
 
             <div class="ai-card__chips">
-              <span>SQL É™saslarÄ±</span>
+              <span>SQL əsasları</span>
               <span>Data vizuallaÅŸdÄ±rma</span>
-              <span>Praktiki layihÉ™</span>
+              <span>Praktiki layihə</span>
             </div>
 
             <div class="ai-card__steps">
-              <div class="ai-step is-done"><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> SÉ™viyyÉ™ qiymÉ™tlÉ™ndirmÉ™si</div>
-              <div class="ai-step is-active"><span>2</span> SQL kursu Â· 3/8 dÉ™rs</div>
-              <div class="ai-step"><span>3</span> Portfolio layihÉ™si</div>
+              <div class="ai-step is-done"><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> Səviyyə qiymətləndirməsi</div>
+              <div class="ai-step is-active"><span>2</span> SQL kursu · 3/8 dərs</div>
+              <div class="ai-step"><span>3</span> Portfolio layihəsi</div>
             </div>
 
             <button class="btn ai-card__btn" id="aiTipsBtn">
-              TÃ¶vsiyÉ™lÉ™rÉ™ bax
+              Tövsiyələrə bax
               <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
             </button>
           </section>
 
-          <!-- HÉ™ftÉ™lik aktivlik -->
+          <!-- Həftəlik aktivlik -->
           <section class="panel-card activity-card panel-section">
             <div class="panel-card__head">
               <div>
                 <span class="panel-card__kicker">Son 7 gÃ¼n</span>
-                <h2>HÉ™ftÉ™lik aktivlik</h2>
+                <h2>Həftəlik aktivlik</h2>
               </div>
               <span class="activity-card__total">4s 20d</span>
             </div>
@@ -356,19 +356,19 @@
             </div>
 
             <div class="activity-card__foot">
-              <span><b>+18%</b> keÃ§É™n hÉ™ftÉ™yÉ™ nisbÉ™tÉ™n</span>
-              <span class="activity-card__legend"><i></i> Ã–yrÉ™nmÉ™ vaxtÄ±</span>
+              <span><b>+18%</b> keçən həftəyə nisbətən</span>
+              <span class="activity-card__legend"><i></i> Öyrənmə vaxtı</span>
             </div>
           </section>
 
-          <!-- Yol xÉ™ritÉ™si -->
+          <!-- Yol xəritəsi -->
           <section class="panel-card roadmap-card panel-section" id="yol-xeritesi">
             <div class="panel-card__head">
               <div>
-                <span class="panel-card__kicker">FÉ™rdi plan</span>
-                <h2>Karyera yol xÉ™ritÉ™si</h2>
+                <span class="panel-card__kicker">Fərdi plan</span>
+                <h2>Karyera yol xəritəsi</h2>
               </div>
-              <button class="panel-card__link" id="roadmapBtn">PlanÄ± yenilÉ™ <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+              <button class="panel-card__link" id="roadmapBtn">Planı yenilə <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
             </div>
 
             <ol class="roadmap">
@@ -376,14 +376,14 @@
                 <span class="roadmap-step__dot"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
                 <div class="roadmap-step__body">
                   <strong>Qeydiyyat</strong>
-                  <span>Profil vÉ™ mÉ™qsÉ™dlÉ™r tamamlandÄ±</span>
+                  <span>Profil və məqsədlər tamamlandı</span>
                 </div>
                 <span class="roadmap-step__status">Tamam</span>
               </li>
               <li class="roadmap-step is-done">
                 <span class="roadmap-step__dot"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
                 <div class="roadmap-step__body">
-                  <strong>QiymÉ™tlÉ™ndirmÉ™</strong>
+                  <strong>Qiymətləndirmə</strong>
                   <span>Bacariq profili yaradÄ±ldÄ±</span>
                 </div>
                 <span class="roadmap-step__status">Tamam</span>
@@ -391,8 +391,8 @@
               <li class="roadmap-step is-active">
                 <span class="roadmap-step__dot">3</span>
                 <div class="roadmap-step__body">
-                  <strong>Ã–yrÉ™nmÉ™</strong>
-                  <span>SQL vÉ™ data vizuallaÅŸdÄ±rma</span>
+                  <strong>Öyrənmə</strong>
+                  <span>SQL və data vizuallaşdırma</span>
                   <div class="roadmap-step__bar"><i style="width:60%"></i></div>
                 </div>
                 <span class="roadmap-step__status">Aktiv</span>
@@ -400,18 +400,18 @@
               <li class="roadmap-step">
                 <span class="roadmap-step__dot">4</span>
                 <div class="roadmap-step__body">
-                  <strong>Ä°rÉ™lilÉ™yiÅŸ</strong>
-                  <span>NÉ™ticÉ™lÉ™rin izlÉ™nmÉ™si</span>
+                  <strong>İrəliləyiş</strong>
+                  <span>Nəticələrin izlənməsi</span>
                 </div>
-                <span class="roadmap-step__status">GÃ¶zlÉ™yir</span>
+                <span class="roadmap-step__status">Gözləyir</span>
               </li>
               <li class="roadmap-step">
                 <span class="roadmap-step__dot">5</span>
                 <div class="roadmap-step__body">
                   <strong>Karyera</strong>
-                  <span>CV vÉ™ vakansiya mÃ¼raciÉ™ti</span>
+                  <span>CV və vakansiya müraciəti</span>
                 </div>
-                <span class="roadmap-step__status">GÃ¶zlÉ™yir</span>
+                <span class="roadmap-step__status">Gözləyir</span>
               </li>
             </ol>
           </section>
@@ -420,7 +420,7 @@
           <section class="panel-card courses-card panel-section" id="kurslar">
             <div class="panel-card__head">
               <div>
-                <span class="panel-card__kicker">TÃ¶vsiyÉ™ olunan</span>
+                <span class="panel-card__kicker">Tövsiyə olunan</span>
                 <h2>KurslarÄ±n</h2>
               </div>
               <div class="panel-card__actions">
@@ -430,14 +430,14 @@
             </div>
 
             <ul class="course-list" id="courseList">
-              <li class="course" data-course-id="sql" data-search="sql mÉ™lumat bazalarÄ± data">
+              <li class="course" data-course-id="sql" data-search="sql məlumat bazaları data">
                 <div class="course__icon course__icon--blue"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></div>
                 <div class="course__body">
                   <div class="course__top">
-                    <strong>SQL vÉ™ mÉ™lumat bazalarÄ±</strong>
+                    <strong>SQL və məlumat bazaları</strong>
                     <span data-course-pct>0%</span>
                   </div>
-                  <span class="course__meta">Data Â· 8 dÉ™rs Â· 3 saat</span>
+                  <span class="course__meta">Data · 8 dərs · 3 saat</span>
                   <div class="bar"><i data-course-bar style="--w:0%"></i></div>
                 </div>
                 <button class="course__btn" data-course-btn data-course-link="sql">BaÅŸla</button>
@@ -450,20 +450,20 @@
                     <strong>Data vizuallaÅŸdÄ±rma</strong>
                     <span data-course-pct>0%</span>
                   </div>
-                  <span class="course__meta">Analitika Â· 6 dÉ™rs Â· 2.5 saat</span>
+                  <span class="course__meta">Analitika · 6 dərs · 2.5 saat</span>
                   <div class="bar"><i data-course-bar style="--w:0%"></i></div>
                 </div>
                 <button class="course__btn" data-course-btn data-course-link="viz">BaÅŸla</button>
               </li>
 
-              <li class="course" data-course-id="soft" data-search="Ã¼nsiyyÉ™t tÉ™qdimat soft skills">
+              <li class="course" data-course-id="soft" data-search="ünsiyyət təqdimat soft skills">
                 <div class="course__icon course__icon--violet"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div>
                 <div class="course__body">
                   <div class="course__top">
-                    <strong>ÃœnsiyyÉ™t vÉ™ tÉ™qdimat</strong>
+                    <strong>Ünsiyyət və təqdimat</strong>
                     <span data-course-pct>0%</span>
                   </div>
-                  <span class="course__meta">Soft skills Â· 5 dÉ™rs Â· 2 saat</span>
+                  <span class="course__meta">Soft skills · 5 dərs · 2 saat</span>
                   <div class="bar"><i data-course-bar style="--w:0%"></i></div>
                 </div>
                 <button class="course__btn" data-course-btn data-course-link="soft">BaÅŸla</button>
@@ -486,10 +486,10 @@
                 <span>Şəhər</span>
                 <select id="jobCityFilter">
                   <option value="all">Hamısı</option>
-                  <option value="Bak?">Bak?</option>
+                  <option value="Bakı">Bakı</option>
                   <option value="Gəncə">Gəncə</option>
                   <option value="Sumqayıt">Sumqayıt</option>
-                  <option value="??ki">??ki</option>
+                  <option value="Şəki">Şəki</option>
                   <option value="Lənkəran">Lənkəran</option>
                   <option value="Uzaqdan">Uzaqdan</option>
                 </select>
@@ -517,8 +517,8 @@
         </div>
 
         <p class="dashboard__note">
-          Bu, tÉ™qdimat É™sasÄ±nda hazÄ±rlanmÄ±ÅŸ <b>nÃ¼munÉ™ paneldir</b> â€” gÃ¶stÉ™ricilÉ™r demo mÉ™qsÉ™di daÅŸÄ±yÄ±r.
-          <a href="index.html">Ana sÉ™hifÉ™yÉ™ qayÄ±t</a>
+          Bu, təqdimat əsasında hazırlanmış <b>nümunə paneldir</b> — göstəricilər demo məqsədi daşıyır.
+          <a href="index.html">Ana səhifəyə qayıt</a>
         </p>
       </main>
     </div>
