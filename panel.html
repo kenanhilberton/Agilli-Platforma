@@ -13,14 +13,6 @@
   <link rel="stylesheet" href="css/panel.css">
   <script>
     document.documentElement.classList.add('js');
-    /* Demo auth qapısı: sessiya yoxdursa giriş səhifəsinə yönləndir */
-    (function () {
-      try {
-        var hasUser = window.localStorage.getItem('ireli_user') || window.localStorage.getItem('ireli_auth') ||
-          window.sessionStorage.getItem('ireli_user') || window.sessionStorage.getItem('ireli_auth');
-        if (!hasUser) window.location.replace('giris.html');
-      } catch (e) { /* storage əlçatmazdır */ }
-    })();
   </script>
 </head>
 <body class="panel-body">

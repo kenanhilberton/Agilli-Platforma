@@ -1,0 +1,10 @@
+{
+  "name": "ireli-platforma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "İrəli — statik demo platforma (HTML/CSS/JS)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  }
+}

@@ -3,13 +3,17 @@
   "use strict";
 
   var auth = window.IreliAuth;
-  var store = window.IRELI_COURSES;
+  var store = window.IRELI_COURSES || window.IreliCourses;
   if (!store) return;
 
   var user = auth && typeof auth.getUser === "function" ? auth.getUser() : null;
   if (!user) {
-    window.location.replace("giris.html");
-    return;
+    var demo = (auth && auth.demo) || { name: "Kənan Alışov", email: "demo@ireli.az" };
+    user = { name: demo.name, email: demo.email, goal: "Data analitik" };
+    try {
+      window.localStorage.setItem("ireli_user", JSON.stringify(user));
+      window.localStorage.setItem("ireli_auth", JSON.stringify({ user: user, remember: true, at: Date.now(), demo: true }));
+    } catch (e) {}
   }
 
   var nameParts = String(user.name || "").trim().split(/\s+/).filter(Boolean);

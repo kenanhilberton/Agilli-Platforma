@@ -62,8 +62,8 @@
       <section class="lesson-view">
         <div class="lesson-view__top">
           <div>
-            <span class="course-kicker" id="lessonType">Dərs</span>
-            <p class="lesson-view__index" id="lessonIndex">Dərs 1</p>
+            <span class="course-kicker" id="lessonType">Video dərs</span>
+            <p class="lesson-view__index" id="lessonIndex">Dərs 1 / 8</p>
             <h2 id="lessonTitle">Dərs adı</h2>
             <p class="lesson-view__meta" id="lessonMeta"></p>
           </div>
@@ -97,7 +97,15 @@
             <p id="lessonTask"></p>
           </div>
 
-          <div class="practice-card" id="practiceCard">
+          <div class="lesson-code" id="lessonCodeWrap" hidden>
+            <div class="lesson-code__head">
+              <span>Nümunə</span>
+              <button type="button" class="lesson-code__copy" id="copyCodeBtn">Kopyala</button>
+            </div>
+            <pre><code id="lessonCode"></code></pre>
+          </div>
+
+          <div class="practice-card" id="practiceCard" hidden>
             <div class="practice-card__head">
               <div>
                 <h4>Praktikanı yerinə yetir</h4>
@@ -106,20 +114,12 @@
               <span class="practice-card__counter" id="practiceCounter">0 / 1</span>
             </div>
             <label class="practice-card__label" for="practiceAnswer">Cavabın</label>
-            <textarea id="practiceAnswer" rows="4" placeholder="Burada cavabını yaz..."></textarea>
+            <textarea id="practiceAnswer" rows="5" placeholder="Cavabını bura yaz..."></textarea>
             <div class="practice-card__actions">
               <button type="button" class="btn btn--primary btn--sm" id="checkPracticeBtn">Yoxla</button>
               <button type="button" class="btn btn--ghost btn--sm" id="clearPracticeBtn">Təmizlə</button>
             </div>
             <div class="practice-feedback" id="practiceFeedback" role="status" aria-live="polite"></div>
-          </div>
-
-          <div class="lesson-code" id="lessonCodeWrap" hidden>
-            <div class="lesson-code__head">
-              <span>Nümunə</span>
-              <button type="button" class="lesson-code__copy" id="copyCodeBtn">Kopyala</button>
-            </div>
-            <pre><code id="lessonCode"></code></pre>
           </div>
         </div>
 
