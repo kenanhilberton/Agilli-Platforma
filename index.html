@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>─░r╔Öli ΓÇö G╔Öl╔Öc╔Öyin ╔Öm╔Ök bazar─▒na a─ƒ─▒ll─▒ platforma</title>
-  <meta name="description" content="Bacar─▒qlar─▒n─▒ qiym╔Ötl╔Öndir, f╔Ördi ├╢yr╔Önm╔Ö plan─▒ qur v╔Ö karyerana add─▒m at. G╔Öl╔Öc╔Öyin ╔Öm╔Ök bazar─▒na haz─▒rla┼ƒmaq ├╝├º├╝n a─ƒ─▒ll─▒ platforma.">
+  <title>İrəli — Gələcəyin əmək bazarına ağıllı platforma</title>
+  <meta name="description" content="Bacarıqlarını qiymətləndir, fərdi öyrənmə planı qur və karyerana addım at. Gələcəyin əmək bazarına hazırlaşmaq üçün ağıllı platforma.">
   <meta name="theme-color" content="#081226">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,416 +12,173 @@
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
-<body id="top">
+<body>
+  <a class="skip-link" href="#hero">Məzmunun üzərinə keç</a>
 
-  <!-- ===== SVG ikon kitabxanas─▒ ===== -->
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M6.5 13.5 12 8l5.5 5.5M12 8.4V19"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 4.6 4.6L19.5 6.8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8.5 6.8 8.2 5.2-8.2 5.2V6.8Z"/></symbol>
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.2 13.8 8.2 18.8 10l-5 1.8L12 16.8l-1.8-5L5.2 10l5-1.8L12 3.2Z"/><path d="m18.4 15.4.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9Z"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.6v12.8L19 12 8.5 5.6Z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2.2"/><path d="M8.5 20.5h7M12 16.5v4"/></symbol>
-    <symbol id="i-brain" viewBox="0 0 24 24"><path d="M11.8 5.3a2.6 2.6 0 0 0-5.1.5 3 3 0 0 0-1.6 5.1 3 3 0 0 0 1.3 5.3 2.8 2.8 0 0 0 5.4.8V5.3Z"/><path d="M12.2 5.3a2.6 2.6 0 0 1 5.1.5 3 3 0 0 1 1.6 5.1 3 3 0 0 1-1.3 5.3 2.8 2.8 0 0 1-5.4.8V5.3Z"/><path d="M12 8.2v7.6"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 2.6 14.6 0 17M12 3.5c-2.6 2.4-2.6 14.6 0 17"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.6 6h6.4a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.4"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12" rx="2.4"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 12.5h18M12 12.5v3"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.2" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M16 5.6a3 3 0 0 1 0 5.6M17.6 14.7a5 5 0 0 1 2.9 4.8"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.6A2.6 2.6 0 0 1 6.6 3H20v15H6.6A2.6 2.6 0 0 0 4 20.6V5.6Z"/><path d="M4 20.6A2.6 2.6 0 0 1 6.6 18H20"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8.5 16v-3.5M13 16V8.5M17.5 16v-5.5"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.4V12l3 1.9"/></symbol>
-    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M13 2.8s1.6 3.6 1.6 5.7c0 1.4-1 2.5-2.3 2.5 0-2-1-3.6-1-3.6S8.6 9.7 8.6 12.4A5.8 5.8 0 0 0 20 14c0-4.6-3.6-7.9-7-11.2Z"/><path d="M6.2 13.2A4.4 4.4 0 0 0 4 17a5 5 0 0 0 2 4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20.5h16M6.5 16.5v-5M12 16.5V6M17.5 16.5v-8.2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M6.5 4.5h8A3 3 0 0 1 17.5 7.5v12h-9A2 2 0 0 0 6.5 21v-16.5Z"/><path d="M6.5 4.5A2 2 0 0 0 4.5 6.5V20A2 2 0 0 1 6.5 18h11"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><path d="M3.5 8.5h17v10a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18.5v-10Z"/><path d="M9 8.5V6.6A1.6 1.6 0 0 1 10.6 5h2.8A1.6 1.6 0 0 1 15 6.6v1.9M3.5 12.5h17"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="2.2"/><circle cx="17.5" cy="17.5" r="2.2"/><path d="M8.6 7.2h4.2a3.2 3.2 0 1 1 0 6.4h-1.6a3.2 3.2 0 1 0 0 6.4h4.2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19 6.4v5.1c0 4.5-3 7.4-7 9.5-4-2.1-7-5-7-9.5V6.4l7-2.9Z"/><path d="m9.2 12 1.9 1.9 3.8-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 1.9"/></symbol>
+    <symbol id="i-dev" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="11.5" rx="2"/><path d="M8 20h8M10 16v4M14 16v4M9 8.2 7 10.2 9 12.2M15 8.2l2 2-2 2M12.8 7.6l-1.6 5.2"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.2" r="3"/><path d="M3.5 19.2c0-3 2.4-5 5.5-5s5.5 2 5.5 5"/><path d="M15.2 11.4a2.4 2.4 0 1 0-1.1-4.5M14.8 14.4c2.2 0 4 .9 4.7 2.9"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.3l5.4-.8L12 3.6Z" fill="currentColor" stroke="none"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.2 2.5 4.6 13.6H11l-1 7.9 8.6-11.1H12l1.2-7.9Z"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="m4 7.4 8 5.6 8-5.6"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.6 8.5 12 4l9.4 4.5L12 13 2.6 8.5Z"/><path d="M6.2 10.6v4.7c0 1.5 2.6 3 5.8 3s5.8-1.5 5.8-3v-4.7"/><path d="M21.4 8.5v5.2"/></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.6"/><path d="M8.4 13.5 6.8 21l5.2-2.6 5.2 2.6-1.6-7.5"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.6 4.6"/></symbol>
-    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.6 1.8 5.8 1.8 5.8H4.2S6 14.1 6 9.5Z"/><path d="M10 19a2 2 0 0 0 4 0"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol>
-    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14 4.5H6.5A2.5 2.5 0 0 0 4 7v10a2.5 2.5 0 0 0 2.5 2.5H14"/><path d="m17 8 4 4-4 4M21 12H10"/></symbol>
+    <symbol id="i-loc" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.4"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
-    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.5 6.5C6.9 7.8 5.5 10 5.5 13v3.5h5V11H8c.2-1.4 1-2.4 2.5-3.2l-1-1.3Zm9 0c-2.6 1.3-4 3.5-4 6.5v3.5h5V11H17c.2-1.4 1-2.4 2.5-3.2l-1-1.3Z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V17M8 7.4v.1M11.8 17v-3.7a2.4 2.4 0 0 1 4.8 0V17"/></symbol>
-    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.8" y="5.5" width="18.4" height="13" rx="4"/><path d="m10.4 9.4 4.6 2.6-4.6 2.6V9.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.6 4.6"/></symbol>
   </svg>
 
-  <a class="skip-link" href="#main">M╔Özmuna ke├º</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- ===== Header ===== -->
   <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top">
+    <div class="container nav">
+      <a class="brand" href="#hero" aria-label="İrəli — ana səhifə">
         <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span>
-        <span class="brand__name">ir╔Öli</span>
+        <span class="brand__name">irəli</span>
       </a>
-
-      <nav class="nav" aria-label="╞Åsas naviqasiya">
-        <a href="#problem">Niy╔Ö d╔Öyi┼ƒir</a>
-        <a href="#bacariqlar">Bacar─▒qlar</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menyunu aç">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Əsas naviqasiya">
+        <a href="#addimlar">Necə işləyir</a>
+        <a href="#faydalar">Üstünlüklər</a>
+        <a href="#istiqametler">İstiqamətlər</a>
         <a href="#platforma">Platforma</a>
-        <a href="#ai">AI</a>
-        <a href="#addimlar">Nec╔Ö i┼ƒl╔Öyir</a>
+        <a href="#faq">Suallar</a>
       </nav>
-
       <div class="nav-actions">
         <a class="btn btn--ghost btn--sm" href="giris.html">Daxil ol</a>
-        <a class="btn btn--primary btn--sm" href="qeydiyyat.html">
-          Qeydiyyat
-          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
-        </a>
-        <button class="menu-btn" id="menuBtn" aria-label="Menyunu a├º" aria-expanded="false" aria-controls="mobileMenu">
-          <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>
-        </button>
+        <a class="btn btn--primary btn--sm" href="qeydiyyat.html">Qeydiyyat <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-menu__inner" aria-label="Mobil naviqasiya">
+        <a href="#addimlar">Necə işləyir</a>
+        <a href="#faydalar">Üstünlüklər</a>
+        <a href="#istiqametler">İstiqamətlər</a>
+        <a href="#platforma">Platforma</a>
+        <a href="#faq">Suallar</a>
+      </nav>
+      <div class="mobile-menu__actions">
+        <a class="btn btn--ghost-dark" href="giris.html">Daxil ol</a>
+        <a class="btn btn--primary" href="qeydiyyat.html">Qeydiyyat <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </header>
 
-  <!-- ===== Mobil menyu ===== -->
-  <div class="mobile-menu" id="mobileMenu" hidden>
-    <div class="mobile-menu__head">
-      <a class="brand brand--dark" href="#top">
-        <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span>
-        <span class="brand__name">ir╔Öli</span>
-      </a>
-      <button class="menu-btn menu-btn--dark" id="menuClose" aria-label="Menyunu ba─ƒla">
-        <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
-      </button>
-    </div>
-    <nav class="mobile-nav" aria-label="Mobil naviqasiya">
-      <a href="#problem">Niy╔Ö d╔Öyi┼ƒir</a>
-      <a href="#bacariqlar">Bacar─▒qlar</a>
-      <a href="#platforma">Platforma</a>
-      <a href="#ai">S├╝ni intellekt</a>
-      <a href="#faydalar">Kiml╔Ör ├╝├º├╝n</a>
-      <a href="#addimlar">Nec╔Ö i┼ƒl╔Öyir</a>
-    </nav>
-    <div class="mobile-menu__actions">
-      <a class="btn btn--ghost-dark" href="giris.html">Daxil ol</a>
-      <a class="btn btn--primary" href="qeydiyyat.html">Qeydiyyat <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-
   <main id="main">
-
-    <!-- ===== Hero ===== -->
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero__glow" aria-hidden="true"></div>
-      <div class="hero__grid" aria-hidden="true"></div>
-
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero__bg" aria-hidden="true"><span class="blob blob--a"></span><span class="blob blob--b"></span><span class="blob blob--c"></span><span class="gridlines"></span></div>
       <div class="container hero__inner">
-        <div class="hero__copy">
-          <span class="eyebrow eyebrow--light">
-            <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
-            AI d╔Öst╔Ökli karyera platformas─▒
-          </span>
-
-          <h1 id="heroTitle">
-            G╔Öl╔Öc╔Öyin ╔Öm╔Ök bazar─▒na
-            <span class="grad-text">bu g├╝nd╔Ön</span>
-            haz─▒rla┼ƒ.
-          </h1>
-
-          <p class="hero__lead">
-            Bacar─▒qlar─▒n─▒ inki┼ƒaf etdir, imkanlar─▒n─▒ k╔Ö┼ƒf et v╔Ö g╔Öl╔Öc╔Öyini planla.
-            ─░r╔Öli s╔Önin ├╝├º├╝n f╔Ördi ├╢yr╔Önm╔Ö v╔Ö karyera yol x╔Örit╔Ösi qurur.
-          </p>
-
+        <div class="hero__copy" data-reveal="fade-right">
+          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> AI dəstəkli karyera platforması</span>
+          <h1 id="heroTitle">Gələcəyin əmək bazarına <span class="grad-text">bu gündən</span> hazırlaş.</h1>
+          <p class="hero__lead">Bacarıqlarını inkişaf etdir, imkanlarını kəşf et və gələcəyini planla. İrəli sənin üçün fərdi öyrənmə və karyera yol xəritəsi qurur.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="qeydiyyat.html">
-              Pulsuz ba┼ƒla
-              <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-            <a class="btn btn--ghost btn--lg" href="#addimlar">
-              <span class="btn__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
-              Nec╔Ö i┼ƒl╔Öyir?
-            </a>
+            <a class="btn btn--primary btn--lg" href="qeydiyyat.html">Pulsuz başla <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="#addimlar"><span class="btn__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span> Necə işləyir</a>
           </div>
-
           <div class="hero__stats">
-            <div class="stat">
-              <span class="stat__num" data-count="12000" data-suffix="+">0</span>
-              <span class="stat__label">istifad╔Ö├ºi</span>
-            </div>
-            <div class="stat">
-              <span class="stat__num" data-count="240" data-suffix="+">0</span>
-              <span class="stat__label">kurs v╔Ö resurs</span>
-            </div>
-            <div class="stat">
-              <span class="stat__num" data-count="94" data-suffix="%">0</span>
-              <span class="stat__label">m╔Ömnunluq</span>
-            </div>
+            <div class="stat"><span class="stat__num" data-count="12000" data-suffix="+">0</span><span class="stat__label">istifadəçi</span></div>
+            <div class="stat"><span class="stat__num" data-count="240" data-suffix="+">0</span><span class="stat__label">kurs və resurs</span></div>
+            <div class="stat"><span class="stat__num" data-count="92" data-suffix="%">0</span><span class="stat__label">məmnunluq</span></div>
           </div>
         </div>
-
-        <!-- Dashboard vizual─▒ -->
-        <div class="hero__visual" aria-hidden="true">
-          <div class="dash">
-            <div class="dash__top">
-              <div class="dash__title"><span class="live-dot"></span> ┼₧╔Öxsi panel</div>
-              <span class="chip chip--live">Canl─▒</span>
-            </div>
-
-            <div class="dash__profile">
-              <div class="avatar">KA</div>
-              <div class="dash__who">
-                <strong>K╔Önan Al─▒┼ƒov</strong>
-                <span>H╔Öd╔Öf: Data analitiki</span>
-              </div>
-              <span class="chip chip--soft">Plan B</span>
-            </div>
-
+        <div class="hero__visual" data-reveal="fade-left" aria-hidden="true">
+          <div class="dash" data-tilt>
+            <div class="dash__top"><div class="dash__dots"><span></span><span></span><span></span></div><span class="dash__title">Şəxsi panel</span><span class="chip chip--live"><i></i> Aktiv</span></div>
+            <div class="dash__profile"><div class="avatar">A</div><div class="dash__who"><strong>Admin</strong><span>Hədəf: Data analitiki</span></div><span class="chip chip--soft">Demo</span></div>
             <div class="dash__body">
-              <div class="ring-wrap">
-                <svg class="ring" viewBox="0 0 120 120" role="presentation">
-                  <circle class="ring__track" cx="60" cy="60" r="52"/>
-                  <circle class="ring__meter" cx="60" cy="60" r="52" pathLength="100"/>
-                </svg>
-                <div class="ring__text"><b>78%</b><span>├╝mumi haz─▒rl─▒q</span></div>
-              </div>
-
+              <div class="ring-wrap"><svg class="ring" viewBox="0 0 120 120" role="presentation"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__meter" cx="60" cy="60" r="52" pathLength="100"/></svg><div class="ring__text"><b>78%</b><span>ümumi hazırlıq</span></div></div>
               <div class="dash__bars">
-                <div class="skillbar">
-                  <div class="skillbar__row"><span>R╔Öq╔Ömsal bacar─▒q</span><b>78%</b></div>
-                  <div class="bar"><i style="--w:78%"></i></div>
-                </div>
-                <div class="skillbar">
-                  <div class="skillbar__row"><span>├£nsiyy╔Öt</span><b>65%</b></div>
-                  <div class="bar"><i style="--w:65%"></i></div>
-                </div>
-                <div class="skillbar">
-                  <div class="skillbar__row"><span>Analitik d├╝┼ƒ├╝nc╔Ö</span><b>82%</b></div>
-                  <div class="bar"><i style="--w:82%"></i></div>
-                </div>
+                <div class="skillbar"><div class="skillbar__row"><span>Rəqəmsal bacarıq</span><b>78%</b></div><div class="bar"><i style="--w:78%"></i></div></div>
+                <div class="skillbar"><div class="skillbar__row"><span>Ünsiyyət</span><b>65%</b></div><div class="bar"><i style="--w:65%"></i></div></div>
+                <div class="skillbar"><div class="skillbar__row"><span>Analitik düşüncə</span><b>82%</b></div><div class="bar"><i style="--w:82%"></i></div></div>
               </div>
             </div>
-
-            <div class="dash__foot">
-              <div class="dash__next">
-                <span>N├╢vb╔Öti add─▒m</span>
-                <strong>SQL ╔Ösaslar─▒ ┬╖ 3/8 d╔Örs</strong>
-              </div>
-              <span class="dash__arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-            </div>
+            <div class="dash__footer"><div class="dash__next"><span class="dash__next-label">Bu həftənin hədəfi</span><strong>SQL əsasları</strong><small>2 dərs qaldı</small></div><div class="mini-bars"><i style="--h:38%"></i><i style="--h:56%"></i><i style="--h:44%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i style="--h:86%"></i></div></div>
           </div>
-
-          <div class="float float--ai">
-            <div class="float__icon"><svg class="ico"><use href="#i-spark"/></svg></div>
-            <div class="float__text">
-              <span>AI t├╢vsiy╔Ösi</span>
-              <strong>SQL kursunu tamamla</strong>
-              <em>H╔Öd╔Öfin╔Ö 2 h╔Öft╔Ö qal─▒r</em>
-            </div>
-          </div>
-
-          <div class="float float--streak">
-            <span class="float__flame"><svg class="ico"><use href="#i-flame"/></svg></span>
-            <div class="float__text">
-              <strong>12 g├╝n</strong>
-              <span>ard─▒c─▒l ├╢yr╔Önm╔Ö</span>
-            </div>
-          </div>
+          <div class="float float--a" data-float><div class="float__icon"><svg class="ico"><use href="#i-spark"/></svg></div><div><strong>AI tövsiyəsi</strong><p>“Danışıq mədəniyyəti” kursu ilə ünsiyyət bacarığını gücləndir.</p></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== H╔Ör╔Ök╔Ötli lent ===== -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <div class="marquee__group">
-          <span>R╔Öq╔Ömsal savadl─▒l─▒q</span><i></i>
-          <span>S├╝ni intellekt</span><i></i>
-          <span>T╔Önqidi d├╝┼ƒ├╝nc╔Ö</span><i></i>
-          <span>├£nsiyy╔Öt</span><i></i>
-          <span>Yarad─▒c─▒ yana┼ƒma</span><i></i>
-          <span>Uy─ƒunla┼ƒma</span><i></i>
-          <span>Karyera planlamas─▒</span><i></i>
-          <span>Praktiki layih╔Öl╔Ör</span><i></i>
-        </div>
-        <div class="marquee__group">
-          <span>R╔Öq╔Ömsal savadl─▒l─▒q</span><i></i>
-          <span>S├╝ni intellekt</span><i></i>
-          <span>T╔Önqidi d├╝┼ƒ├╝nc╔Ö</span><i></i>
-          <span>├£nsiyy╔Öt</span><i></i>
-          <span>Yarad─▒c─▒ yana┼ƒma</span><i></i>
-          <span>Uy─ƒunla┼ƒma</span><i></i>
-          <span>Karyera planlamas─▒</span><i></i>
-          <span>Praktiki layih╔Öl╔Ör</span><i></i>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== Problem ===== -->
-    <section class="section" id="problem">
+    <section class="section section--soft" id="addimlar">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg> D╔Öyi┼ƒ╔Ön d├╝nya</span>
-          <h2>╞Åm╔Ök bazar─▒ niy╔Ö d╔Öyi┼ƒir?</h2>
-          <p>Texnologiya v╔Ö yeni i┼ƒ modell╔Öri pe┼ƒ╔Öl╔Örin g╔Öl╔Öc╔Öyini formala┼ƒd─▒r─▒r. D╔Öyi┼ƒikliyi izl╔Öy╔Ön deyil, ona ╔Övv╔Ölc╔Öd╔Ön haz─▒rla┼ƒan qazan─▒r.</p>
-        </div>
-
-        <div class="grid grid--3">
-          <article class="card" data-reveal style="--d:.05s">
-            <span class="card__index">01</span>
-            <div class="icon-tile icon-tile--blue"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></div>
-            <h3>R╔Öq╔Ömsalla┼ƒma</h3>
-            <p>Bir ├ºox proses avtomatla┼ƒd─▒r─▒l─▒r, i┼ƒl╔Ör daha s├╝r╔Ötli v╔Ö m╔Ölumat ╔Ösasl─▒ olur.</p>
-          </article>
-
-          <article class="card" data-reveal style="--d:.12s">
-            <span class="card__index">02</span>
-            <div class="icon-tile icon-tile--violet"><svg class="ico" aria-hidden="true"><use href="#i-brain"/></svg></div>
-            <h3>S├╝ni intellekt</h3>
-            <p>Yeni al╔Ötl╔Ör b╔Özi tap┼ƒ─▒r─▒qlar─▒ d╔Öyi┼ƒir, eyni zamanda tam yeni pe┼ƒ╔Öl╔Ör yarad─▒r.</p>
-          </article>
-
-          <article class="card" data-reveal style="--d:.19s">
-            <span class="card__index">03</span>
-            <div class="icon-tile icon-tile--teal"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg></div>
-            <h3>Qlobal r╔Öqab╔Öt</h3>
-            <p>─░┼ƒ╔Ög├╢t├╝r╔Önl╔Ör ├ºevik, ├╢yr╔Önm╔Öy╔Ö a├º─▒q v╔Ö m├╝xt╔Ölif bacar─▒qlar─▒ olan namiz╔Ödl╔Ör axtar─▒r.</p>
-          </article>
-        </div>
-
-        <div class="callout" data-reveal>
-          <span class="callout__icon"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>
-          <p><strong>╞Åsas fikir:</strong> d╔Öyi┼ƒiklikd╔Ön qorxmaq yox, ona haz─▒r olmaq laz─▒md─▒r.</p>
+        <div class="section-head section-head--center" data-reveal><span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Addım-addım</span><h2>İrəli necə işləyir?</h2><p class="lead">Dörd sadə addımla bacarıqlarını kəşf et, inkişaf planını qur və karyerana doğru irəlilə.</p></div>
+        <div class="steps">
+          <article class="step" data-reveal><div class="step__top"><div class="step__icon"><svg class="ico"><use href="#i-people"/></svg></div><span class="step__num">01</span></div><h3>Qeydiyyatdan keç</h3><p>Hesabını yarat və karyera hədəfini seç.</p></article>
+          <article class="step" data-reveal><div class="step__top"><div class="step__icon"><svg class="ico"><use href="#i-target"/></svg></div><span class="step__num">02</span></div><h3>Bacarıqlarını test et</h3><p>Qısa testlərlə güclü və zəif tərəflərini öyrən.</p></article>
+          <article class="step" data-reveal><div class="step__top"><div class="step__icon"><svg class="ico"><use href="#i-book"/></svg></div><span class="step__num">03</span></div><h3>Öyrənməyə başla</h3><p>Sənə uyğun kurslar və tapşırıqlarla inkişaf et.</p></article>
+          <article class="step" data-reveal><div class="step__top"><div class="step__icon"><svg class="ico"><use href="#i-brief"/></svg></div><span class="step__num">04</span></div><h3>Karyerana başla</h3><p>Vakansiyalara müraciət et və hədəfinə çat.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- ===== Bacar─▒qlar ===== -->
-    <section class="section section--white" id="bacariqlar">
+    <section class="section section--ink" id="faydalar">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg> T╔Öl╔Öb olunan bacar─▒qlar</span>
-          <h2>G╔Öl╔Öc╔Öyin i┼ƒ d├╝nyas─▒nda n╔Öy╔Ö d╔Öy╔Ör verilir?</h2>
-          <p>U─ƒur t╔Ökc╔Ö diplomla deyil, bilik v╔Ö bacar─▒qlar─▒n birl╔Ö┼ƒm╔Ösi il╔Ö ├╢l├º├╝l├╝r. Bu be┼ƒ bacar─▒q s╔Önin ╔Ön g├╝cl├╝ r╔Öqab╔Öt ├╝st├╝nl├╝y├╝nd├╝r.</p>
-        </div>
-
-        <div class="skills">
-          <article class="skill" data-reveal style="--d:.04s">
-            <div class="icon-tile icon-tile--blue"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></div>
-            <h3>R╔Öq╔Ömsal savadl─▒l─▒q</h3>
-            <p>Komp├╝ter, proqramlar, m╔Ölumat v╔Ö onlayn al╔Ötl╔Örl╔Ö i┼ƒl╔Öm╔Ök.</p>
-            <span class="skill__tag">╞Åsas t╔Öm╔Öl</span>
-          </article>
-
-          <article class="skill" data-reveal style="--d:.1s">
-            <div class="icon-tile icon-tile--violet"><svg class="ico" aria-hidden="true"><use href="#i-brain"/></svg></div>
-            <h3>T╔Önqidi d├╝┼ƒ├╝nc╔Ö</h3>
-            <p>M╔Ölumat─▒ t╔Öhlil etm╔Ök, yoxlamaq v╔Ö d├╝zg├╝n q╔Örar verm╔Ök.</p>
-            <span class="skill__tag">Q╔Örar verm╔Ö</span>
-          </article>
-
-          <article class="skill" data-reveal style="--d:.16s">
-            <div class="icon-tile icon-tile--teal"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div>
-            <h3>├£nsiyy╔Öt</h3>
-            <p>Komandada i┼ƒl╔Öm╔Ök v╔Ö fikirl╔Öri ayd─▒n, inand─▒r─▒c─▒ ifad╔Ö etm╔Ök.</p>
-            <span class="skill__tag">Komanda i┼ƒi</span>
-          </article>
-
-          <article class="skill skill--wide" data-reveal style="--d:.22s">
-            <div class="icon-tile icon-tile--amber"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></div>
-            <h3>Yarad─▒c─▒ yana┼ƒma</h3>
-            <p>Probleml╔Ör╔Ö standart olmayan, yeni h╔Öll yollar─▒ tapmaq v╔Ö ideyalar─▒ praktikaya ├ºevirm╔Ök.</p>
-            <span class="skill__tag">─░nnovasiya</span>
-          </article>
-
-          <article class="skill skill--wide" data-reveal style="--d:.28s">
-            <div class="icon-tile icon-tile--green"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg></div>
-            <h3>Uy─ƒunla┼ƒma</h3>
-            <p>Yeni texnologiya v╔Ö ┼ƒ╔Örait╔Ö tez ├╢yr╔Ö┼ƒm╔Ök, d╔Öyi┼ƒikliyi f├╝rs╔Öt╔Ö ├ºevirm╔Ök.</p>
-            <span class="skill__tag">├çeviklik</span>
-          </article>
+        <div class="section-head section-head--row" data-reveal><div><span class="eyebrow"><span class="eyebrow__dot"></span> Niyə İrəli?</span><h2>Gələcəyini planlamaq üçün<br><span class="text-accent">lazım olan hər şey.</span></h2></div><p class="lead lead--light">Bacarıqdan karyeraya qədər bütün yolu bir platformada, ağıllı tövsiyələrlə keç.</p></div>
+        <div class="features">
+          <article class="feature-card" data-reveal><div class="feature-card__icon"><svg class="ico"><use href="#i-chart"/></svg></div><h3>Bacarıq analizi</h3><p>Testlər və tapşırıqlar vasitəsilə güclü və inkişaf etdirilməli tərəfləri müəyyən edir.</p></article>
+          <article class="feature-card" data-reveal><div class="feature-card__icon"><svg class="ico"><use href="#i-book"/></svg></div><h3>Fərdi öyrənmə planı</h3><p>Məqsədə uyğun kurslar, mövzular və praktiki tapşırıqlar təklif edir.</p></article>
+          <article class="feature-card" data-reveal><div class="feature-card__icon"><svg class="ico"><use href="#i-brief"/></svg></div><h3>Karyera dəstəyi</h3><p>CV hazırlamaq, müsahibəyə hazırlaşmaq və vakansiya tapmaq üçün kömək edir.</p></article>
+          <article class="feature-card" data-reveal><div class="feature-card__icon"><svg class="ico"><use href="#i-route"/></svg></div><h3>Karyera yol xəritəsi</h3><p>Hədəfinə aparan addımları mərhələli şəkildə göstərir və irəliləyişini izləyir.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- ===== Platforma ===== -->
-    <section class="section" id="platforma">
-      <div class="container split">
-        <div class="split__text" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg> Platforma</span>
-          <h2>A─ƒ─▒ll─▒ platforma n╔Ödir?</h2>
-          <p class="lead">─░stifad╔Ö├ºiy╔Ö karyera yolunu planla┼ƒd─▒rmaqda k├╢m╔Ök ed╔Ön r╔Öq╔Ömsal m├╝hit.</p>
-          <p>A─ƒ─▒ll─▒ platforma insan─▒n maraqlar─▒n─▒, bilik s╔Öviyy╔Ösini v╔Ö m╔Öqs╔Ödl╔Örini n╔Öz╔Ör╔Ö alaraq ona uy─ƒun ├╢yr╔Önm╔Ö v╔Ö karyera imkanlar─▒ t╔Öqdim edir.</p>
+    <section class="section" id="istiqametler">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal><div><span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Nə öyrənəcəksən?</span><h2>Gələcəyin bacarıqlarını<br>bu gündən qur.</h2></div><p class="lead">Sənayenin ən çox tələb etdiyi istiqamətlər üzrə praktiki kurslar.</p></div>
+        <div class="tracks">
+          <a class="track" href="kurs.html?kurs=sql-analitika" data-reveal><div class="track__top"><div class="track__icon track__icon--blue"><svg class="ico"><use href="#i-chart"/></svg></div><svg class="ico track__arrow" aria-hidden="true"><use href="#i-arrow-up"/></svg></div><h3>Data analitika</h3><p>Məlumatları oxu, analiz et və qərar verməyi öyrən.</p><span class="track__meta">8 dərs</span></a>
+          <a class="track" href="kurs.html?kurs=data-vizuallashdirma" data-reveal><div class="track__top"><div class="track__icon track__icon--teal"><svg class="ico"><use href="#i-spark"/></svg></div><svg class="ico track__arrow" aria-hidden="true"><use href="#i-arrow-up"/></svg></div><h3>Data vizuallaşdırma</h3><p>Rəqəmləri aydın qrafiklərə və hekayələrə çevir.</p><span class="track__meta">6 dərs</span></a>
+          <a class="track" href="kurs.html?kurs=danisiq-unsiyyet" data-reveal><div class="track__top"><div class="track__icon track__icon--violet"><svg class="ico"><use href="#i-people"/></svg></div><svg class="ico track__arrow" aria-hidden="true"><use href="#i-arrow-up"/></svg></div><h3>Ünsiyyət və təqdimat</h3><p>Fikrini inamla çatdır, komanda ilə effektiv işləməyi öyrən.</p><span class="track__meta">5 dərs</span></a>
+        </div>
+      </div>
+    </section>
 
+    <section class="section section--soft" id="platforma">
+      <div class="container platform">
+        <div class="platform__copy" data-reveal="fade-right">
+          <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Platforma</span>
+          <h2>Bacarıq profilin<br>bir baxışda.</h2>
+          <p class="lead">Hansı bacarıqların güclüdür, hansılərini inkişaf etdirməlisən — İrəli sənə aydın şəkildə göstərir.</p>
           <ul class="checklist">
-            <li><span class="check"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> Bacar─▒qlar─▒n qiym╔Ötl╔Öndirilm╔Ösi</li>
-            <li><span class="check"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> F╔Ördi ├╢yr╔Önm╔Ö t├╢vsiy╔Öl╔Öri</li>
-            <li><span class="check"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> Vakansiya v╔Ö t╔Öcr├╝b╔Ö imkanlar─▒</li>
-            <li><span class="check"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span> ─░nki┼ƒaf─▒n izl╔Önm╔Ösi</li>
+            <li><span class="checklist__ico"><svg class="ico"><use href="#i-check"/></svg></span> Vizual bacarıq analizi</li>
+            <li><span class="checklist__ico"><svg class="ico"><use href="#i-check"/></svg></span> Sənə uyğun kurs tövsiyələri</li>
+            <li><span class="checklist__ico"><svg class="ico"><use href="#i-check"/></svg></span> Real vakansiya uyğunluğu</li>
           </ul>
-
-          <a class="btn btn--dark" href="panel.html">
-            Paneli k╔Ö┼ƒf et
-            <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
+          <a class="btn btn--dark" href="panel.html">Nümunəyə bax <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
-
-        <div class="split__visual" data-reveal style="--d:.12s">
-          <div class="plan-card" id="planCard">
-            <div class="plan-card__head">
-              <div>
-                <span class="plan-card__kicker">┼₧╔Öxsi panel</span>
-                <strong>H╔Öft╔Ölik inki┼ƒaf plan─▒</strong>
-              </div>
-              <div class="mini-ring">
-                <svg viewBox="0 0 72 72" role="presentation">
-                  <circle class="mini-ring__track" cx="36" cy="36" r="30"/>
-                  <circle class="mini-ring__meter" id="planRing" cx="36" cy="36" r="30" pathLength="100"/>
-                </svg>
-                <span id="planPercent">25%</span>
-              </div>
+        <div class="platform__visual" data-reveal="fade-left">
+          <div class="panel-mock">
+            <div class="panel-mock__side">
+              <div class="panel-mock__brand"><span class="brand__mark brand__mark--sm"><img class="brand__logo" src="assets/logo.png" alt="" /></span><span>irəli</span></div>
+              <a class="panel-mock__nav is-on" href="panel.html#icmal"><svg class="ico"><use href="#i-chart"/></svg> İcmal</a>
+              <a class="panel-mock__nav" href="panel.html#bacariqlar"><svg class="ico"><use href="#i-target"/></svg> Bacarıqlar</a>
+              <a class="panel-mock__nav" href="panel.html#kurslar"><svg class="ico"><use href="#i-book"/></svg> Kurslar</a>
+              <a class="panel-mock__nav" href="panel.html#vakansiyalar"><svg class="ico"><use href="#i-brief"/></svg> Vakansiyalar</a>
             </div>
-
-            <p class="plan-card__hint">V╔Özif╔Öl╔Öri i┼ƒar╔Öl╔Ö ΓÇö haz─▒rl─▒q s╔Öviyy╔Ön canl─▒ yenil╔Önsin.</p>
-
-            <ul class="plan-tasks" id="planTasks">
-              <li>
-                <label>
-                  <input type="checkbox" checked>
-                  <span class="plan-tasks__box"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
-                  <span class="plan-tasks__text">R╔Öq╔Ömsal bacar─▒q testini tamamla</span>
-                  <span class="plan-tasks__tag">5 d╔Öq</span>
-                </label>
-              </li>
-              <li>
-                <label>
-                  <input type="checkbox">
-                  <span class="plan-tasks__box"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
-                  <span class="plan-tasks__text">SQL ╔Ösaslar─▒ d╔Örsini izl╔Ö</span>
-                  <span class="plan-tasks__tag">25 d╔Öq</span>
-                </label>
-              </li>
-              <li>
-                <label>
-                  <input type="checkbox">
-                  <span class="plan-tasks__box"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
-                  <span class="plan-tasks__text">CV-ni yenil╔Ö v╔Ö yoxla</span>
-                  <span class="plan-tasks__tag">15 d╔Öq</span>
-                </label>
-              </li>
-              <li>
-                <label>
-                  <input type="checkbox">
-                  <span class="plan-tasks__box"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
-                  <span class="plan-tasks__text">Portfolioya 1 layih╔Ö ╔Ölav╔Ö et</span>
-                  <span class="plan-tasks__tag">40 d╔Öq</span>
-                </label>
-              </li>
-            </ul>
-
-            <div class="plan-card__foot">
-              <div class="plan-card__next">
-                <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
-                <span><b>AI t├╢vsiy╔Ösi:</b> SQL d╔Örsind╔Ön ba┼ƒla ΓÇö h╔Öd╔Öfin╔Ö ╔Ön yax─▒n add─▒md─▒r.</span>
+            <div class="panel-mock__main">
+              <div class="panel-mock__head"><strong>Salam, Admin 👋</strong><span class="chip chip--soft">78% hazır</span></div>
+              <div class="panel-mock__cards">
+                <div class="pm-card"><span class="pm-card__label">Ümumi inkişaf</span><b class="pm-card__val">78%</b><div class="bar"><i style="--w:78%"></i></div></div>
+                <div class="pm-card"><span class="pm-card__label">Tamamlanan kurs</span><b class="pm-card__val">6/12</b><div class="bar"><i style="--w:50%"></i></div></div>
+              </div>
+              <div class="pm-list">
+                <div class="pm-row"><div class="pm-row__ico pm-row__ico--g"><svg class="ico"><use href="#i-check"/></svg></div><div><b>SQL əsasları</b><span>Tamamlandı</span></div><em class="pm-pill pm-pill--done">100%</em></div>
+                <div class="pm-row"><div class="pm-row__ico pm-row__ico--b"><svg class="ico"><use href="#i-book"/></svg></div><div><b>Data vizuallaşdırma</b><span>Davam edir</span></div><em class="pm-pill">45%</em></div>
               </div>
             </div>
           </div>
@@ -429,315 +186,49 @@
       </div>
     </section>
 
-    <!-- ===== ╞Åsas imkanlar ===== -->
-    <section class="section section--white" id="imkanlar">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg> ╞Åsas imkanlar</span>
-          <h2>Bir m╔Ökanda ├╢yr╔Önm╔Ö, qiym╔Ötl╔Öndirm╔Ö v╔Ö karyera</h2>
-          <p>Platforman─▒n ├╝├º ╔Ösas s├╝tunu s╔Önin inki┼ƒaf─▒n─▒ planl─▒, ├╢l├º├╝l╔Ö bil╔Ön v╔Ö davaml─▒ edir.</p>
-        </div>
-
-        <div class="cap-grid">
-          <article class="cap" data-reveal style="--d:.05s">
-            <span class="cap__num">01</span>
-            <div class="icon-tile icon-tile--blue"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div>
-            <h3>A─ƒ─▒ll─▒ analiz</h3>
-            <p>Testl╔Ör v╔Ö tap┼ƒ─▒r─▒qlar vasit╔Ösil╔Ö g├╝cl├╝ v╔Ö inki┼ƒaf etdirilm╔Öli t╔Ör╔Öfl╔Öri m├╝╔Öyy╔Ön edir.</p>
-            <a class="link-arrow" href="panel.html">N├╝mun╔Öy╔Ö bax <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
-          </article>
-
-          <article class="cap" data-reveal style="--d:.12s">
-            <span class="cap__num">02</span>
-            <div class="icon-tile icon-tile--violet"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg></div>
-            <h3>F╔Ördi yol x╔Örit╔Ösi</h3>
-            <p>M╔Öqs╔Öd╔Ö uy─ƒun kurslar, m├╢vzular v╔Ö praktiki tap┼ƒ─▒r─▒qlar t╔Öklif edir.</p>
-            <a class="link-arrow" href="panel.html">N├╝mun╔Öy╔Ö bax <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
-          </article>
-
-          <article class="cap" data-reveal style="--d:.19s">
-            <span class="cap__num">03</span>
-            <div class="icon-tile icon-tile--teal"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></div>
-            <h3>Karyera d╔Öst╔Öyi</h3>
-            <p>CV haz─▒rlamaq, m├╝sahib╔Öy╔Ö haz─▒rla┼ƒmaq v╔Ö vakansiya tapmaq ├╝├º├╝n k├╢m╔Ök edir.</p>
-            <a class="link-arrow" href="panel.html">N├╝mun╔Öy╔Ö bax <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
-          </article>
+    <section class="section section--soft" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head" data-reveal><span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Tez-tez verilən suallar</span><h2>Ağlında sual var?</h2><p class="lead">Sənə kömək etməyə hazırıq. Ən çox verilən sualların cavabları burada.</p></div>
+        <div class="faq" data-reveal>
+          <details class="faq__item"><summary class="faq__q"><span>İrəli nədir və kimlər üçündür?</span><i class="faq__chev" aria-hidden="true"></i></summary><div class="faq__a"><p>İrəli tələbələr, məzunlar və karyerasını dəyişmək istəyənlər üçün hazırlanmış karyera inkişaf platformasıdır. Bacarıqlarını qiymətləndirir, sənə fərdi öyrənmə planı qurur və uyğun vakansiyalar təklif edir.</p></div></details>
+          <details class="faq__item"><summary class="faq__q"><span>Platforma pulsuzdur?</span><i class="faq__chev" aria-hidden="true"></i></summary><div class="faq__a"><p>Bəli, demo versiyada qeydiyyat və əsas funksiyalar pulsuzdur. Öz bacarıq profilini yarada, testləri keçə və fərdi yol xəritəni görə bilərsən.</p></div></details>
+          <details class="faq__item"><summary class="faq__q"><span>Bacarıq qiymətləndirməsi necə işləyir?</span><i class="faq__chev" aria-hidden="true"></i></summary><div class="faq__a"><p>Qısa testlər və tapşırıqlar vasitəsilə rəqəmsal, analitik və yumşaq bacarıqların ölçülür. Nəticəyə əsasən güclü tərəflərin və inkişaf sahələrin göstərilir.</p></div></details>
+          <details class="faq__item"><summary class="faq__q"><span>Vakansiyalar realdır?</span><i class="faq__chev" aria-hidden="true"></i></summary><div class="faq__a"><p>Demo versiyada vakansiyalar real iş elanlarına bənzər nümunələr kimi göstərilir və şəhərə görə filtrlənə bilir.</p></div></details>
         </div>
       </div>
     </section>
 
-    <!-- ===== S├╝ni intellekt ===== -->
-    <section class="section section--dark" id="ai">
-      <div class="ai-orb" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </div>
-      <div class="container split split--ai">
-        <div class="split__text" data-reveal>
-          <span class="eyebrow eyebrow--light"><svg class="ico" aria-hidden="true"><use href="#i-brain"/></svg> Texnologiya</span>
-          <h2>S├╝ni intellektin rolu</h2>
-          <p class="lead">Texnologiya d├╝zg├╝n istifad╔Ö edildikd╔Ö ├╢yr╔Önm╔Öni daha s╔Öm╔Ör╔Öli edir.</p>
-
-          <blockquote class="ai-note">
-            <svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg>
-            <p>S├╝ni intellekt q╔Örar ver╔Ön insan─▒ ╔Öv╔Öz etmir ΓÇö ona daha yax┼ƒ─▒ q╔Örar verm╔Öy╔Ö k├╢m╔Ök edir.</p>
-          </blockquote>
-        </div>
-
-        <ul class="ai-list">
-          <li data-reveal style="--d:.05s">
-            <span class="ai-list__icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
-            <div><h3>S╔Öviyy╔Öy╔Ö uy─ƒun m╔Özmun</h3><p>─░stifad╔Ö├ºinin s╔Öviyy╔Ösin╔Ö uy─ƒun m╔Özmun se├ºir.</p></div>
-          </li>
-          <li data-reveal style="--d:.11s">
-            <span class="ai-list__icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span>
-            <div><h3>Sad╔Ö izahlar</h3><p>├ç╔Ötin m├╢vzular─▒ sad╔Ö izahlarla t╔Öqdim edir.</p></div>
-          </li>
-          <li data-reveal style="--d:.17s">
-            <span class="ai-list__icon"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span>
-            <div><h3>N╔Ötic╔Ö ╔Ösasl─▒ t├╢vsiy╔Öl╔Ör</h3><p>├ûyr╔Önm╔Ö n╔Ötic╔Öl╔Örini t╔Öhlil edib t├╢vsiy╔Öl╔Ör verir.</p></div>
-          </li>
-          <li data-reveal style="--d:.23s">
-            <span class="ai-list__icon"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span>
-            <div><h3>Vaxta q╔Öna╔Öt</h3><p>Vaxta q╔Öna╔Öt edir v╔Ö t╔Ökrarlanan i┼ƒl╔Öri asanla┼ƒd─▒r─▒r.</p></div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===== Kiml╔Ör ├╝├º├╝n ===== -->
-    <section class="section" id="faydalar">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg> Faydalar</span>
-          <h2>T╔Öl╔Öb╔Öl╔Ör v╔Ö i┼ƒ axtaranlar ├╝├º├╝n</h2>
-          <p>Platforma t╔Öhsill╔Ö ╔Öm╔Ök bazar─▒ aras─▒nda k├╢rp├╝ yarad─▒r. ├ûz m╔Örh╔Öl╔Öni se├º v╔Ö n╔Ö qazanaca─ƒ─▒n─▒ g├╢r.</p>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Kiml╔Ör ├╝├º├╝n">
-          <button class="tab is-active" id="tab-students" role="tab" aria-selected="true" aria-controls="panel-students" type="button">
-            <svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg> T╔Öl╔Öb╔Öl╔Ör
-          </button>
-          <button class="tab" id="tab-grads" role="tab" aria-selected="false" aria-controls="panel-grads" type="button" tabindex="-1">
-            <svg class="ico" aria-hidden="true"><use href="#i-award"/></svg> Yeni m╔Özunlar
-          </button>
-          <button class="tab" id="tab-seekers" role="tab" aria-selected="false" aria-controls="panel-seekers" type="button" tabindex="-1">
-            <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg> ─░┼ƒ axtaranlar
-          </button>
-        </div>
-
-        <div class="tab-panels">
-          <div class="tab-panel is-active" id="panel-students" role="tabpanel" aria-labelledby="tab-students" data-reveal>
-            <div class="benefit">
-              <div class="benefit__icon icon-tile icon-tile--blue"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></div>
-              <div class="benefit__body">
-                <h3>T╔Öhsil m├╝dd╔Ötind╔Ö real bacar─▒qlar</h3>
-                <p>T╔Öhsil m├╝dd╔Ötind╔Ö real bacar─▒qlar qazan, layih╔Öl╔Ör haz─▒rla v╔Ö t╔Öcr├╝b╔Ö topla ΓÇö m╔Özun olana q╔Öd╔Ör portfolioya sahib ol.</p>
-                <ul class="tick-list">
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Praktiki layih╔Ö v╔Ö tap┼ƒ─▒r─▒qlar</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> T╔Öcr├╝b╔Ö proqramlar─▒na ├º─▒x─▒┼ƒ</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Pe┼ƒ╔Ökar portfolio formala┼ƒd─▒rma</li>
-                </ul>
-              </div>
-              <div class="benefit__aside">
-                <strong>120+</strong>
-                <span>praktiki layih╔Ö</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="panel-grads" role="tabpanel" aria-labelledby="tab-grads" hidden>
-            <div class="benefit">
-              <div class="benefit__icon icon-tile icon-tile--violet"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg></div>
-              <div class="benefit__body">
-                <h3>─░xtisas─▒na uy─ƒun d├╝zg├╝n istiqam╔Öt</h3>
-                <p>─░xtisas─▒na uy─ƒun istiqam╔Öt se├º, CV-ni g├╝cl╔Öndir v╔Ö ilk m├╝sahib╔Ön╔Ö ╔Öminlikl╔Ö haz─▒rla┼ƒ.</p>
-                <ul class="tick-list">
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Karyera istiqam╔Öti testi</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> CV v╔Ö m├╝sahib╔Ö haz─▒rl─▒─ƒ─▒</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Vakansiya uy─ƒunlu─ƒunun analizi</li>
-                </ul>
-              </div>
-              <div class="benefit__aside">
-                <strong>2x</strong>
-                <span>daha s├╝r╔Ötli i┼ƒ╔Ö d├╝z╔Ölm╔Ö</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="panel-seekers" role="tabpanel" aria-labelledby="tab-seekers" hidden>
-            <div class="benefit">
-              <div class="benefit__icon icon-tile icon-tile--teal"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></div>
-              <div class="benefit__body">
-                <h3>Bacar─▒qlar─▒n─▒ yenil╔Ö, sah╔Öni d╔Öyi┼ƒ</h3>
-                <p>M├╢vcud bacar─▒qlar─▒ yenil╔Ö, yeni sah╔Öy╔Ö ke├º v╔Ö uy─ƒun i┼ƒ imkanlar─▒ tap ΓÇö ke├ºid d├╢vr├╝n├╝ planl─▒ idar╔Ö et.</p>
-                <ul class="tick-list">
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Bacar─▒q bo┼ƒluqlar─▒n─▒n analizi</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Yenid╔Ön haz─▒rl─▒q proqramlar─▒</li>
-                  <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Sah╔Ö d╔Öyi┼ƒimi ├╝├º├╝n yol x╔Örit╔Ösi</li>
-                </ul>
-              </div>
-              <div class="benefit__aside">
-                <strong>50+</strong>
-                <span>karyera istiqam╔Öti</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Nec╔Ö i┼ƒl╔Öyir ===== -->
-    <section class="section section--white" id="addimlar">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg> 5 add─▒m</span>
-          <h2>Platformadan istifad╔Ö m╔Örh╔Öl╔Öl╔Öri</h2>
-          <p>Sad╔Ö v╔Ö ard─▒c─▒l add─▒mlarla ┼ƒ╔Öxsi inki┼ƒaf plan─▒ qurmaq m├╝mk├╝nd├╝r. H╔Ör add─▒m n├╢vb╔Ötini a├º─▒r.</p>
-        </div>
-
-        <ol class="steps">
-          <li class="step" data-reveal style="--d:.04s">
-            <span class="step__num">01</span>
-            <h3>Qeydiyyat</h3>
-            <p>Profil v╔Ö m╔Öqs╔Ödl╔Öri daxil et.</p>
-          </li>
-          <li class="step" data-reveal style="--d:.1s">
-            <span class="step__num">02</span>
-            <h3>Qiym╔Ötl╔Öndirm╔Ö</h3>
-            <p>Bacar─▒q v╔Ö bilik s╔Öviyy╔Öni m├╝╔Öyy╔Ön et.</p>
-          </li>
-          <li class="step" data-reveal style="--d:.16s">
-            <span class="step__num">03</span>
-            <h3>├ûyr╔Önm╔Ö</h3>
-            <p>T├╢vsiy╔Ö olunan kurs v╔Ö tap┼ƒ─▒r─▒qlar─▒ tamamla.</p>
-          </li>
-          <li class="step" data-reveal style="--d:.22s">
-            <span class="step__num">04</span>
-            <h3>─░r╔Ölil╔Öyi┼ƒ</h3>
-            <p>N╔Ötic╔Öl╔Öri izl╔Ö v╔Ö plan─▒ yenil╔Ö.</p>
-          </li>
-          <li class="step" data-reveal style="--d:.28s">
-            <span class="step__num">05</span>
-            <h3>Karyera</h3>
-            <p>CV-ni haz─▒rla v╔Ö i┼ƒ imkanlar─▒na m├╝raci╔Öt et.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===== Haz─▒rl─▒q ===== -->
-    <section class="section" id="hazirliq">
-      <div class="container ready">
-        <div class="ready__intro" data-reveal>
-          <span class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg> G╔Öl╔Öc╔Öy╔Ö haz─▒rl─▒q</span>
-          <h2>G╔Öl╔Öc╔Öy╔Ö haz─▒r olmaq ├╝├º├╝n n╔Ö etm╔Öliyik?</h2>
-          <p>Davaml─▒ inki┼ƒaf ┼ƒ╔Öxsi r╔Öqab╔Öt ├╝st├╝nl├╝y├╝ yarad─▒r. Ki├ºik g├╝nd╔Ölik add─▒mlar uzunm├╝dd╔Ötli f╔Örq╔Ö ├ºevrilir.</p>
-
-          <blockquote class="quote-card">
-            <svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg>
-            <p>G╔Öl╔Öc╔Öyin ╔Öm╔Ök bazar─▒nda ╔Ön b├╢y├╝k ├╝st├╝nl├╝k ΓÇö <span>├╢yr╔Önm╔Öyi bacarmaqd─▒r</span>.</p>
-          </blockquote>
-        </div>
-
-        <ul class="ready-list">
-          <li data-reveal style="--d:.04s">
-            <span class="ready-list__num">01</span>
-            <p>H╔Ör g├╝n yeni bir bacar─▒q ├╢yr╔Önm╔Ök ├╝├º├╝n vaxt ay─▒r</p>
-          </li>
-          <li data-reveal style="--d:.1s">
-            <span class="ready-list__num">02</span>
-            <p>Onlayn kurslar v╔Ö praktiki layih╔Öl╔Örl╔Ö bilikl╔Öri m├╢hk╔Öml╔Öndir</p>
-          </li>
-          <li data-reveal style="--d:.16s">
-            <span class="ready-list__num">03</span>
-            <p>Portfolio v╔Ö CV-ni m├╝t╔Ömadi yenil╔Ö</p>
-          </li>
-          <li data-reveal style="--d:.22s">
-            <span class="ready-list__num">04</span>
-            <p>Komanda i┼ƒi, ├╝nsiyy╔Öt v╔Ö problem h╔Öll etm╔Ö bacar─▒qlar─▒n─▒ inki┼ƒaf etdir</p>
-          </li>
-          <li data-reveal style="--d:.28s">
-            <span class="ready-list__num">05</span>
-            <p>D╔Öyi┼ƒiklikl╔Ör╔Ö a├º─▒q ol v╔Ö ├╢m├╝rboyu ├╢yr╔Ön</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===== CTA ===== -->
-    <section class="cta" id="basla">
+    <section class="cta" id="cta">
+      <div class="cta__bg" aria-hidden="true"><span class="blob blob--cta-a"></span><span class="blob blob--cta-b"></span></div>
       <div class="container cta__inner">
-        <div class="cta__copy" data-reveal>
-          <span class="eyebrow eyebrow--light"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg> Ba┼ƒlamaq ├╝├º├╝n</span>
-          <h2>G╔Öl╔Öc╔Öyini bu g├╝nd╔Ön qur.</h2>
-          <p>Profilini yarat, bacar─▒qlar─▒n─▒ qiym╔Ötl╔Öndir v╔Ö ilk f╔Ördi inki┼ƒaf plan─▒n─▒ ╔Öld╔Ö et.</p>
-        </div>
-
-        <form class="cta__form" id="signupForm" novalidate data-reveal style="--d:.1s">
-          <label class="sr-only" for="email">E-po├ºt ├╝nvan─▒</label>
-          <div class="field">
-            <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
-            <input type="email" id="email" name="email" placeholder="E-po├ºt ├╝nvan─▒n" autocomplete="email" required>
-          </div>
-          <button class="btn btn--primary btn--lg" type="submit">
-            Pulsuz ba┼ƒla
-            <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </button>
-          <p class="form-note" id="formNote">Demo modeldir ΓÇö m╔Ölumatlar he├º yer╔Ö g├╢nd╔Örilmir.</p>
+        <div class="cta__copy" data-reveal><span class="eyebrow"><span class="eyebrow__dot"></span> İndi başla</span><h2>Gələcəyini bu gündən qur.</h2><p class="lead lead--light">Pulsuz qeydiyyatdan keç, bacarıqlarını kəşf et və sənə uyğun karyera yolunu tap.</p><div class="cta__perks"><span><svg class="ico"><use href="#i-check"/></svg> Pulsuz qeydiyyat</span><span><svg class="ico"><use href="#i-check"/></svg> 2 dəqiqəyə başla</span></div></div>
+        <form class="cta__form" id="signupForm" novalidate data-reveal>
+          <label class="field"><span class="field__label">E-poçt ünvanın</span><input class="field__input" type="email" name="email" placeholder="sen@numune.az" autocomplete="email" inputmode="email" required><span class="field__error" id="emailError" role="status" aria-live="polite"></span></label>
+          <button class="btn btn--primary btn--lg btn--full" type="submit">Pulsuz başla <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form-note">Demo rejim — məlumat yalnız bu brauzerdə istifadə olunur.</p>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
-
   </main>
 
-  <!-- ===== Footer ===== -->
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="#top">
-          <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span>
-          <span class="brand__name">ir╔Öli</span>
-        </a>
-        <p>G╔Öl╔Öc╔Öyin ╔Öm╔Ök bazar─▒na haz─▒rla┼ƒmaq ├╝├º├╝n a─ƒ─▒ll─▒ platforma. ├ûyr╔Ön, inki┼ƒaf et, karyeran─▒ qur.</p>
-        <div class="socials">
-          <a href="#" aria-label="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg></a>
-          <a href="#" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a>
-        </div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#hero" aria-label="İrəli — ana səhifə"><span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/logo.png" alt="" /></span><span class="brand__name">irəli</span></a>
+        <p class="footer__tag">Gələcəyin əmək bazarına hazırlaşan ağıllı platforma.</p>
       </div>
-
-      <nav class="footer-col" aria-label="Platforma">
-        <h3>Platforma</h3>
-        <a href="#platforma">A─ƒ─▒ll─▒ analiz</a>
-        <a href="#platforma">F╔Ördi yol x╔Örit╔Ösi</a>
-        <a href="#faydalar">Karyera d╔Öst╔Öyi</a>
-        <a href="panel.html">┼₧╔Öxsi panel</a>
+      <nav class="footer__cols" aria-label="Alt naviqasiya">
+        <div class="footer__col"><h4>Platforma</h4><a href="#addimlar">Necə işləyir</a><a href="#istiqametler">İstiqamətlər</a><a href="panel.html">Şəxsi panel</a></div>
+        <div class="footer__col"><h4>Dəstək</h4><a href="#faq">Suallar</a><a href="giris.html">Daxil ol</a><a href="qeydiyyat.html">Qeydiyyat</a></div>
       </nav>
-
-      <nav class="footer-col" aria-label="Resurslar">
-        <h3>Resurslar</h3>
-        <a href="#bacariqlar">Bacar─▒qlar</a>
-        <a href="#addimlar">Nec╔Ö i┼ƒl╔Öyir</a>
-        <a href="#ai">S├╝ni intellekt</a>
-        <a href="#hazirliq">Haz─▒rl─▒q plan─▒</a>
-      </nav>
-
-      <div class="footer-col">
-        <h3>╞Ålaq╔Ö</h3>
-        <a href="mailto:salam@ireli.az">salam@ireli.az</a>
-        <span class="footer-muted"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Bak─▒, Az╔Örbaycan</span>
-        <span class="footer-muted">H╔Öft╔Ö i├ºi, 09:00ΓÇô18:00</span>
-      </div>
     </div>
-
-    <div class="container footer-bottom">
-      <span>┬⌐ 2026 ─░r╔Öli. B├╝t├╝n h├╝quqlar qorunur.</span>
-      <span>N├╝mun╔Ö m╔Özmun ΓÇö t╔Öqdimat ╔Ösas─▒nda haz─▒rlanm─▒┼ƒ sayt modeli.</span>
+    <div class="container footer__bottom">
+      <p class="footer__copy">© 2026 <span class="brand__name">irəli</span>. Bütün hüquqlar qorunur.</p>
+      <span class="footer__note">Demo model — təqdimat əsasında</span>
     </div>
   </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
+  <button class="to-top" id="toTop" aria-label="Yuxarı qayıt"><svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
   <script src="js/main.js" defer></script>
 </body>
 </html>
