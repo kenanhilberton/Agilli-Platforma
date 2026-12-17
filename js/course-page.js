@@ -8,12 +8,8 @@
 
   var user = auth && typeof auth.getUser === "function" ? auth.getUser() : null;
   if (!user) {
-    var demo = (auth && auth.demo) || { name: "Kənan Alışov", email: "demo@ireli.az" };
-    user = { name: demo.name, email: demo.email, goal: "Data analitik" };
-    try {
-      window.localStorage.setItem("ireli_user", JSON.stringify(user));
-      window.localStorage.setItem("ireli_auth", JSON.stringify({ user: user, remember: true, at: Date.now(), demo: true }));
-    } catch (e) {}
+    window.location.replace("giris.html");
+    return;
   }
 
   var nameParts = String(user.name || "").trim().split(/\s+/).filter(Boolean);
@@ -213,12 +209,12 @@
     }
 
     var done = isDone(activeLesson);
-    var requiresPractice = Boolean(lesson.code); // nümunə olan dərslərdə praktik tələb olunur
+    var requiresPractice = true; // bütün dərslərdə praktik tələb olunur
     var attempts = store.getPracticeAttempts(course.id, activeLesson);
     var practiceReady = !requiresPractice || attempts >= REQUIRED_PRACTICE;
     var practiceCard = document.getElementById("practiceCard");
 
-    if (practiceCard) practiceCard.hidden = !requiresPractice;
+    if (practiceCard) practiceCard.hidden = false;
 
     if (lessonStatus) {
       lessonStatus.textContent = done ? "Tamamlandı" : (practiceReady ? "Tamamlanmağa hazır" : "Praktika lazımdır");
@@ -236,10 +232,10 @@
     }
     if (practiceAnswer) {
       practiceAnswer.value = "";
-      practiceAnswer.disabled = done || !requiresPractice;
+      practiceAnswer.disabled = done;
     }
-    if (checkPracticeBtn) checkPracticeBtn.disabled = done || !requiresPractice;
-    if (clearPracticeBtn) clearPracticeBtn.disabled = done || !requiresPractice;
+    if (checkPracticeBtn) checkPracticeBtn.disabled = done;
+    if (clearPracticeBtn) clearPracticeBtn.disabled = done;
     if (completeBtn) {
       completeBtn.textContent = done ? "Tamamlanıb ✓" : "Dərsi tamamla";
       completeBtn.disabled = done || (requiresPractice && !practiceReady);
@@ -247,9 +243,8 @@
     var note = document.getElementById("courseNote");
     if (note) {
       if (done) note.textContent = "Bu dərs tamamlanıb. Növbəti dərsə keçə bilərsən.";
-      else if (requiresPractice) note.textContent = "Nümunəyə bax, praktik cavabı yaz və yoxlatdıqdan sonra dərsi tamamla.";
-      else if (lesson.video) note.textContent = "Videonu izlədikdən sonra dərsi tamamlaya bilərsən.";
-      else note.textContent = "Dərsi oxuduqdan sonra tamamlayıb növbəti dərsə keçə bilərsən.";
+      else if (lesson.code) note.textContent = "Nümunəyə bax, praktik cavabı yaz və yoxlatdıqdan sonra dərsi tamamla.";
+      else note.textContent = "Dərsi oxu/videoya bax, sonra praktik cavabı yaz və yoxlatdıqdan sonra dərsi tamamla.";
     }
     if (prevBtn) prevBtn.disabled = activeLesson === 0;
     if (nextBtn) nextBtn.disabled = activeLesson === course.lessons.length - 1;
@@ -333,7 +328,7 @@
     completeBtn.addEventListener("click", function () {
       var lesson = course.lessons[activeLesson];
       if (isDone(activeLesson)) return;
-      var requiresPractice = Boolean(lesson && lesson.code);
+      var requiresPractice = true;
       if (requiresPractice && store.getPracticeAttempts(course.id, activeLesson) < REQUIRED_PRACTICE) {
         showToast("Əvvəlcə praktiki tapşırığı düzgün yerinə yetir.");
         return;

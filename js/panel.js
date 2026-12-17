@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var DEMO = { email: "demo@ireli.az", password: "ireli2026", name: "Kənan Alışov" };
+  var DEMO = { email: "demo@ireli.az", password: "ireli2026", name: "Admin" };
 
   function safeParse(raw) {
     try { return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
@@ -23,29 +23,12 @@
     return safeParse(localStorage.getItem("ireli_auth")) || safeParse(sessionStorage.getItem("ireli_auth"));
   }
 
-  /* Demo rejimi: sessiya yoxdursa panel birbaşa açılsın */
-  function ensureDemoSession() {
-    var session = getStoredSession();
-    var user = getSessionUser();
-    if (session && user) return { session: session, user: user };
-    var demoUser = {
-      name: DEMO.name,
-      email: DEMO.email,
-      goal: "Data analitik"
-    };
-    var payload = { user: demoUser, remember: true, at: Date.now(), demo: true };
-    try {
-      localStorage.setItem("ireli_auth", JSON.stringify(payload));
-      localStorage.setItem("ireli_user", JSON.stringify(demoUser));
-      sessionStorage.removeItem("ireli_auth");
-      sessionStorage.removeItem("ireli_user");
-    } catch (e) {}
-    return { session: payload, user: demoUser };
+  var session = getStoredSession();
+  var sessionUser = getSessionUser();
+  if (!session || !sessionUser) {
+    window.location.replace("giris.html");
+    return;
   }
-
-  var current = ensureDemoSession();
-  var session = current.session;
-  var sessionUser = current.user;
 
   function escapeHtml(str) {
     return String(str || "").replace(/[&<>"']/g, function (c) {
@@ -333,7 +316,7 @@
     var el = document.getElementById(id);
     if (!el) return;
     var topbar = document.querySelector('.topbar');
-    var offset = (topbar ? topbar.offsetHeight : 0) + 16;
+    var offset = (topbar ? topbar.offsetHeight : 0) + 18;
     var top = el.getBoundingClientRect().top + window.pageYOffset - offset;
     window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
@@ -353,13 +336,106 @@
   var sections = navLinks.map(function (a) { return document.getElementById((a.getAttribute('href') || '').slice(1)); }).filter(Boolean);
   function updateSpy() {
     if (!sections.length) return;
-    var marker = window.scrollY + (window.innerHeight * 0.28);
+    var topbar = document.querySelector('.topbar');
+    var offset = (topbar ? topbar.offsetHeight : 0) + 90;
     var current = sections[0].id;
-    sections.forEach(function (sec) { if (sec.offsetTop <= marker) current = sec.id; });
+    sections.forEach(function (sec) {
+      var rect = sec.getBoundingClientRect();
+      if (rect.top <= offset && rect.bottom > offset) current = sec.id;
+    });
     setActiveNav(current);
   }
   window.addEventListener('scroll', updateSpy, { passive: true });
   window.addEventListener('resize', updateSpy);
+
+  // ---------- Vakansiyalar ----------
+  var JOBS = [
+    { title: 'Junior Data Analyst', company: 'Kapital Bank', city: 'Bakı', mode: 'Hibrid', match: 92, logo: 'KB', color: 'green', tags: 'data sql excel analyst' },
+    { title: 'Data Analytics Intern', company: 'PASHA Holding', city: 'Bakı', mode: 'Ofis', match: 88, logo: 'PH', color: 'blue', tags: 'data intern analytics' },
+    { title: 'BI Analyst', company: 'Azercell', city: 'Bakı', mode: 'Uzaqdan', match: 81, logo: 'AZ', color: 'violet', tags: 'bi analyst dashboard' },
+    { title: 'Məhsul Analitiki', company: 'ABB', city: 'Bakı', mode: 'Hibrid', match: 79, logo: 'AB', color: 'blue', tags: 'mehsul product analyst' },
+    { title: 'Rəqəmsal Marketinq Analitiki', company: 'Kontakt Home', city: 'Bakı', mode: 'Ofis', match: 76, logo: 'KH', color: 'green', tags: 'marketing analyst digital' },
+    { title: 'SQL Mütəxəssisi (Junior)', company: 'Bank Respublika', city: 'Bakı', mode: 'Hibrid', match: 90, logo: 'BR', color: 'violet', tags: 'sql data baza' },
+    { title: 'Data Operator', company: 'Azerpost', city: 'Gəncə', mode: 'Ofis', match: 74, logo: 'AP', color: 'blue', tags: 'data operator gence' },
+    { title: 'Biznes Analitik', company: 'Milla Dairy', city: 'Sumqayıt', mode: 'Ofis', match: 72, logo: 'MD', color: 'green', tags: 'business analyst sumqayit' },
+    { title: 'CRM Analitik', company: 'Nar', city: 'Bakı', mode: 'Hibrid', match: 84, logo: 'NR', color: 'violet', tags: 'crm analyst' },
+    { title: 'Satış Analitiki', company: 'Bravo', city: 'Bakı', mode: 'Ofis', match: 77, logo: 'BV', color: 'green', tags: 'sales analyst satis' },
+    { title: 'Məlumat Bazası üzrə Köməkçi', company: 'ASAN Xidmət', city: 'Şəki', mode: 'Ofis', match: 70, logo: 'AX', color: 'blue', tags: 'database melumat seki' },
+    { title: 'Junior Reporting Specialist', company: 'SOCAR', city: 'Bakı', mode: 'Hibrid', match: 86, logo: 'SC', color: 'green', tags: 'reporting analyst' },
+    { title: 'Texniki Dəstək / Data', company: 'CityNet', city: 'Sumqayıt', mode: 'Ofis', match: 68, logo: 'CN', color: 'violet', tags: 'support data texniki' },
+    { title: 'Uzaqdan Data Köməkçisi', company: 'Smart Solutions', city: 'Uzaqdan', mode: 'Uzaqdan', match: 83, logo: 'SS', color: 'blue', tags: 'remote data uzaqdan' },
+    { title: 'Logistika Analitiki', company: 'Silk Way', city: 'Lənkəran', mode: 'Ofis', match: 71, logo: 'SW', color: 'green', tags: 'logistika analyst lenkeran' },
+    { title: 'Kontent və Data Koordinatoru', company: 'Irsad Telecom', city: 'Şəki', mode: 'Hibrid', match: 69, logo: 'IT', color: 'violet', tags: 'kontent data koordinator seki' }
+  ];
+
+  function escapeText(s){ return String(s||'').replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+
+  function jobMatchesCity(job, city) {
+    if (!city || city === 'all') return true;
+    if (city === 'Uzaqdan') return job.mode === 'Uzaqdan' || job.city === 'Uzaqdan';
+    return job.city === city;
+  }
+
+  function renderJobItem(job) {
+    var loc = job.city === 'Uzaqdan' ? 'Uzaqdan' : (job.city + ' ? ' + job.mode);
+    return '' +
+      '<li class="job" data-search="' + escapeText((job.title + ' ' + job.company + ' ' + job.city + ' ' + job.mode + ' ' + job.tags).toLocaleLowerCase('az')) + '" data-city="' + escapeText(job.city) + '" data-mode="' + escapeText(job.mode) + '">' +
+        '<div class="job__logo job__logo--' + escapeText(job.color) + '">' + escapeText(job.logo) + '</div>' +
+        '<div class="job__body">' +
+          '<strong>' + escapeText(job.title) + '</strong>' +
+          '<span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> ' + escapeText(job.company) + ' ? ' + escapeText(loc) + '</span>' +
+        '</div>' +
+        '<span class="job__match">' + job.match + '%</span>' +
+      '</li>';
+  }
+
+  function getSelectedCity() {
+    var sel = document.getElementById('jobCityFilter');
+    return sel ? sel.value : 'all';
+  }
+
+  function renderJobs() {
+    var city = getSelectedCity();
+    var list = document.getElementById('jobList');
+    var allList = document.getElementById('allJobsList');
+    var count = document.getElementById('jobCount');
+    var allCount = document.getElementById('allJobsCount');
+    var empty = document.getElementById('jobsEmpty');
+    var filtered = JOBS.filter(function (j) { return jobMatchesCity(j, city); });
+    var top = filtered.slice(0, 4);
+    if (list) list.innerHTML = top.map(renderJobItem).join('');
+    if (allList) allList.innerHTML = filtered.map(renderJobItem).join('');
+    if (count) count.textContent = filtered.length + ' vakansiya';
+    if (allCount) allCount.textContent = String(filtered.length);
+    if (empty) empty.hidden = filtered.length !== 0;
+    applyFilter();
+  }
+
+  var jobCityFilter = document.getElementById('jobCityFilter');
+  if (jobCityFilter) jobCityFilter.addEventListener('change', renderJobs);
+
+  var allJobsBtn = document.getElementById('allJobsBtn');
+  var allJobsPanel = document.getElementById('allJobsPanel');
+  var allJobsClose = document.getElementById('allJobsClose');
+  function openAllJobs() {
+    if (!allJobsPanel) return;
+    allJobsPanel.hidden = false;
+    allJobsPanel.classList.add('is-open');
+    renderJobs();
+    var y = allJobsPanel.getBoundingClientRect().top + window.pageYOffset - 100;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+  }
+  function closeAllJobs() {
+    if (!allJobsPanel) return;
+    allJobsPanel.hidden = true;
+    allJobsPanel.classList.remove('is-open');
+  }
+  if (allJobsBtn) allJobsBtn.addEventListener('click', function () {
+    if (allJobsPanel && !allJobsPanel.hidden) { closeAllJobs(); allJobsBtn.textContent = 'Bütün vakansiyalar'; return; }
+    openAllJobs();
+    allJobsBtn.textContent = 'Siyahını gizlət';
+  });
+  if (allJobsClose) allJobsClose.addEventListener('click', function () { closeAllJobs(); if (allJobsBtn) allJobsBtn.textContent = 'Bütün vakansiyalar'; });
 
   // ---------- Search filter ----------
   var search = document.getElementById('panelSearch');
@@ -431,6 +507,7 @@
 
   // ---------- Init ----------
   syncCourses();
+  renderJobs();
   // handle hash on load
   var initial = (location.hash || '#icmal').slice(1);
   if (initial && document.getElementById(initial)) {

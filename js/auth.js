@@ -9,7 +9,7 @@
   var USERS_KEY = "ireli_users";
 
   var DEMO = {
-    name: "Kənan Alışov",
+    name: "Admin",
     email: "demo@ireli.az",
     password: "ireli2026"
   };
@@ -395,12 +395,21 @@
     );
 
     var params = new URLSearchParams(window.location.search);
-    var currentUser = getSessionUser();
 
     if (params.get("cikis") === "1") {
+      clearSession();
+      if (mode === "login") {
+        var le = document.getElementById("loginEmail");
+        var lp = document.getElementById("loginPassword");
+        var rm = document.getElementById("rememberMe");
+        if (le) le.value = "";
+        if (lp) lp.value = "";
+        if (rm) rm.checked = false;
+      }
       showAlert("success", "Hesabdan çıxış etdin. Yenidən daxil ola bilərsən.");
     }
 
+    var currentUser = getSessionUser();
     if (currentUser && params.get("cikis") !== "1") {
       window.location.replace("panel.html");
       return;

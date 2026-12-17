@@ -293,29 +293,29 @@
 
   var PRACTICE = {
     sql: [
-      { keywords: ['cədvəl', 'sətir', 'sütun'], hint: 'Cədvəl, sətir və sütun anlayışlarını yaz.' },
+      { keywords: ['cədvəl', 'sətir', 'sütun', 'məlumat'], hint: 'Cədvəl, sətir və sütun anlayışlarını yaz.' },
       { keywords: ['select', 'from'], hint: 'SELECT və FROM açar sözlərini istifadə et.' },
-      { keywords: ['where'], hint: 'WHERE şərtini yaz.' },
+      { keywords: ['where', '>', 'şərt', '100'], hint: 'WHERE şərtini yaz (məs: WHERE mebleg > 100).' },
       { keywords: ['order', 'desc', 'limit'], hint: 'ORDER BY, DESC və LIMIT istifadə et.' },
-      { keywords: ['count', 'sum', 'avg'], hint: 'COUNT, SUM və ya AVG funksiyalarından yaz.' },
-      { keywords: ['group', 'by'], hint: 'GROUP BY ilə qruplaşdırmağı göstər.' },
+      { keywords: ['count', 'sum', 'avg', 'umumi'], hint: 'COUNT, SUM və ya AVG funksiyalarından yaz.' },
+      { keywords: ['group', 'by', 'şəhər'], hint: 'GROUP BY ilə qruplaşdırmağı göstər.' },
       { keywords: ['join', 'on'], hint: 'JOIN və ON ilə cədvəlləri birləşdir.' },
-      { keywords: ['group', 'order', 'limit'], hint: 'GROUP BY, ORDER BY və LIMIT istifadə et.' }
+      { keywords: ['group', 'order', 'limit', 'sum'], hint: 'GROUP BY, ORDER BY və LIMIT istifadə et.' }
     ],
     viz: [
-      { keywords: ['məna', 'sual', 'mesaj'], hint: 'Qrafikin hansı sualı cavabladığını yaz.' },
-      { keywords: ['sütun', 'xətt', 'trend'], hint: 'Müqayisə və trend üçün qrafik növlərini yaz.' },
-      { keywords: ['başlıq', 'ox', 'rəng'], hint: 'Başlıq, ox və rəng düzəlişlərini yaz.' },
-      { keywords: ['kpi', 'filtr', 'detal'], hint: 'KPI, filtr və detal səviyyələrini yaz.' },
-      { keywords: ['kontekst', 'insayt', 'tövsiyə'], hint: 'Kontekst, insight və tövsiyəni yaz.' },
-      { keywords: ['qrafik', 'kpi', 'satış'], hint: 'Satış qrafiki və KPI seçimini yaz.' }
+      { keywords: ['qrafik', 'aydın', 'mesaj', 'sual'], hint: 'Qrafikin hansı sualı cavabladığını və mesajını yaz.' },
+      { keywords: ['sütun', 'xətt', 'trend', 'müqayisə'], hint: 'Müqayisə üçün sütun, trend üçün xətt qrafiki yaz.' },
+      { keywords: ['başlıq', 'ox', 'rəng'], hint: 'Başlıq, ox adları və rəng düzəlişlərini yaz.' },
+      { keywords: ['kpi', 'filtr', 'detal', 'dashboard'], hint: 'KPI, filtr və detal səviyyələrini yaz.' },
+      { keywords: ['kontekst', 'insight', 'tövsiyə', 'nəticə'], hint: 'Kontekst, insight və tövsiyə yaz.' },
+      { keywords: ['qrafik', 'kpi', 'satış', 'dashboard'], hint: 'Dashboard üçün KPI və qrafik seçimini yaz.' }
     ],
     soft: [
-      { keywords: ['qısa', 'aydın', 'konkret'], hint: 'Qısa, aydın və konkret mesaj yaz.' },
-      { keywords: ['rol', 'vaxt', 'məlumat'], hint: 'Rol, vaxt və məlumat verməyi yaz.' },
-      { keywords: ['giriş', 'əsas', 'yekun'], hint: 'Giriş, əsas hissə və yekun strukturu yaz.' },
-      { keywords: ['bir', 'başlıq', 'vizual'], hint: 'Bir fikir, aydın başlıq və vizual qaydasını yaz.' },
-      { keywords: ['çıxış', 'arqument', 'yekun'], hint: 'Çıxış planında arqument və yekun olsun.' }
+      { keywords: ['qısa', 'aydın', 'konkret', 'status'], hint: 'Qısa, aydın və konkret mesaj yaz.' },
+      { keywords: ['rol', 'vaxt', 'məlumat', 'komanda'], hint: 'Rol, vaxt və məlumat verməyi qeyd et.' },
+      { keywords: ['giriş', 'əsas', 'yekun', 'slayd'], hint: 'Giriş, əsas hissə və yekun strukturunu yaz.' },
+      { keywords: ['slayd', 'başlıq', 'vizual', 'mətn'], hint: 'Bir slaydda bir fikir, az mətn, aydın başlıq yaz.' },
+      { keywords: ['çıxış', 'arqument', 'yekun', 'plan'], hint: 'Çıxış planında arqument və yekun olsun.' }
     ]
   };
 
